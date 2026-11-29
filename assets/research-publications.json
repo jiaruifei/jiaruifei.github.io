@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-11-28",
+  "checkedOn": "2026-11-29",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-11-28",
-      "lastSuccess": "2026-11-28",
+      "checkedOn": "2026-11-29",
+      "lastSuccess": "2026-11-29",
       "matches": 33
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-11-28",
-      "lastSuccess": "2026-11-28",
+      "checkedOn": "2026-11-29",
+      "lastSuccess": "2026-11-29",
       "matches": 4
     }
   ],
@@ -69,10 +69,10 @@
       ],
       "year": 2026,
       "submitted": "2026-11-21",
-      "updated": "2026-11-25",
-      "url": "https://hexagonmath.org/2611.00790v2",
+      "updated": "2026-11-28",
+      "url": "https://hexagonmath.org/2611.00790v3",
       "repository": "hexagon",
-      "summary": "Suppose the mutable part of a skew-symmetrizable seed admits a reddening sequence. We prove that the regular theta basis of the middle algebra is normalized perfect for the derivations attached to frozen sinks and sources reachable by mutation. Its $g$-vectors are the lattice points of a rational polyhedral cone in every seed. When $i$ is a sink, the theta function with index $g$ can be raised exactly $g_i$ times, and its highest nonzero divided derivative is again a theta function. Local nilpotence and the Serre relations for each family of derivations hold on the upper cluster algebra with polynomial frozen variables even without…",
+      "summary": "The exchange matrix and its symmetrizer of a skew-symmetrizable seed determine two families of derivations, indexed by the frozen vertices that become sinks or sources relative to the mutable vertices. In characteristic zero they are locally nilpotent on the upper cluster algebra with polynomial frozen variables, and each family satisfies the Serre relations. We characterize the \\emph{exact pairs} whose derivations form an $\\mathfrak{sl}_2$-triple with their commutator. If every chosen sink has an exact source partner, the derivations give an integrable action of a derived Kac--Moody algebra. Each Cartan component has finite or affine type,…",
       "tags": [
         "representations",
         "clusters"
