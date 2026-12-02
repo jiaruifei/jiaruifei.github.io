@@ -4,16 +4,16 @@
   "sources": [
     {
       "id": "arxiv",
-      "status": "complete",
-      "checkedOn": "2026-11-30",
+      "status": "error",
+      "checkedOn": "2026-12-01",
       "lastSuccess": "2026-11-30",
-      "matches": 33
+      "error": "export.arxiv.org: HTTP 403"
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-11-30",
-      "lastSuccess": "2026-11-30",
+      "checkedOn": "2026-12-01",
+      "lastSuccess": "2026-12-01",
       "matches": 4
     }
   ],
@@ -43,25 +43,6 @@
       "journalUrl": null
     },
     {
-      "id": "hexagon-2611.00816",
-      "title": "Cluster-Crystal Realization of KR Cartan Algebras",
-      "authors": [
-        "Jiarui Fei"
-      ],
-      "year": 2026,
-      "submitted": "2026-11-21",
-      "updated": "2026-11-21",
-      "url": "https://hexagonmath.org/2611.00816v1",
-      "repository": "hexagon",
-      "summary": "We realize the Cartan algebras of restricted Kirillov--Reshetikhin modules as Cox rings of affine Schubert varieties, with Cartan degree given by the primitive divisor class. This yields upper cluster structures with non-inverted frozen variables for untwisted and diagram-twisted current algebras. In untwisted type, translation of the loop parameter gives a second cluster structure whose frozen variables are indexed by the affine Dynkin nodes. We construct charts adapted to the finite Chevalley operators and both shifted affine simple-root operators. For every untwisted finite simple type, every fundamental node, and every Cartan degree, the…",
-      "tags": [
-        "representations",
-        "clusters"
-      ],
-      "journal": null,
-      "journalUrl": null
-    },
-    {
       "id": "hexagon-2611.00790",
       "title": "Crystal Structures on Theta Bases",
       "authors": [
@@ -73,6 +54,25 @@
       "url": "https://hexagonmath.org/2611.00790v3",
       "repository": "hexagon",
       "summary": "The exchange matrix and its symmetrizer of a skew-symmetrizable seed determine two families of derivations, indexed by the frozen vertices that become sinks or sources relative to the mutable vertices. In characteristic zero they are locally nilpotent on the upper cluster algebra with polynomial frozen variables, and each family satisfies the Serre relations. We characterize the \\emph{exact pairs} whose derivations form an $\\mathfrak{sl}_2$-triple with their commutator. If every chosen sink has an exact source partner, the derivations give an integrable action of a derived Kac--Moody algebra. Each Cartan component has finite or affine type,…",
+      "tags": [
+        "representations",
+        "clusters"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
+    {
+      "id": "hexagon-2611.00816",
+      "title": "Kirillov--Reshetikhin crystals from cluster structures on KR Cartan algebras",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-11-21",
+      "updated": "2026-12-01",
+      "url": "https://hexagonmath.org/2611.00816v2",
+      "repository": "hexagon",
+      "summary": "For each finite node $r$ of an affine Dynkin diagram, we identify the Cartan algebra of the restricted Kirillov--Reshetikhin (KR) current modules with the Cox ring of an affine Schubert variety. Applying our {crystal cluster theory} to the Schubert seed, we realize the finite crystal in each Cartan degree on the labels of regular theta functions. To recover color $0$ in untwisted type, we translate the loop parameter. Each raising or lowering generator then acts in a suitable chart as a monomial times a partial derivative with respect to a frozen variable. In four twisted families we obtain the affine arrows by transposing untwisted seeds,…",
       "tags": [
         "representations",
         "clusters"
