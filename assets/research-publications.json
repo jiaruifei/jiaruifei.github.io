@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-11-30",
+  "checkedOn": "2026-12-03",
   "sources": [
     {
       "id": "arxiv",
-      "status": "error",
-      "checkedOn": "2026-12-01",
-      "lastSuccess": "2026-11-30",
-      "error": "export.arxiv.org: HTTP 403"
+      "status": "complete",
+      "checkedOn": "2026-12-03",
+      "lastSuccess": "2026-12-03",
+      "matches": 34
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-01",
-      "lastSuccess": "2026-12-01",
+      "checkedOn": "2026-12-03",
+      "lastSuccess": "2026-12-03",
       "matches": 4
     }
   ],
@@ -25,6 +25,26 @@
   },
   "additions": [
     {
+      "id": "2611.38705",
+      "title": "Common Crystal Lattices and Upper Global Bases for Quantum Cluster Algebras",
+      "authors": [
+        "Jiarui Fei",
+        "Tian Liu"
+      ],
+      "year": 2026,
+      "submitted": "2026-11-28",
+      "updated": "2026-11-28",
+      "url": "https://arxiv.org/abs/2611.38705",
+      "repository": "arxiv",
+      "summary": "For a compatible quantum seed with skew-symmetrizable mutable matrix admitting a reddening sequence, we construct a seed-independent lattice. The unique integral bar-invariant lifts of its distinguished residues form the common triangular basis after inversion of the frozen variables. With selected frozen variables kept polynomial, the regular lifts span precisely when every lift and its corresponding classical theta function have equal orders along those divisors. We quantize the boundary derivations at reachable sinks and sources. In each nonzero divided-power expansion of a regular lift, the term of greatest string height is unique. Its…",
+      "tags": [
+        "representations",
+        "clusters"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
+    {
       "id": "2611.32571",
       "title": "Theta Functions and Intrinsic Mirrors of Laurent Phenomenon Algebras",
       "authors": [
@@ -32,7 +52,7 @@
       ],
       "year": 2026,
       "submitted": "2026-11-24",
-      "updated": "2026-11-24",
+      "updated": "2026-11-29",
       "url": "https://arxiv.org/abs/2611.32571",
       "repository": "arxiv",
       "summary": "We construct bases of upper Laurent phenomenon algebras over a field by minimizing Newton polytopes in a single seed. For any translation-invariant total order on the exponents, each least exponent $a$ that occurs determines a smallest Newton polytope $Q_a$. Choose one element with Newton polytope $Q_a$ and least term $x^a$ for each such $a$. These elements form a basis. In every reachable seed chart, every Gauss valuation takes a nonzero basis expansion to the minimum of its values on the nonzero summands. Suppose the algebra has Laurent coefficients and smooth spectrum over an algebraically closed field of characteristic zero. After…",
