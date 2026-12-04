@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-03",
+  "checkedOn": "2026-12-04",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-03",
-      "lastSuccess": "2026-12-03",
-      "matches": 34
+      "checkedOn": "2026-12-04",
+      "lastSuccess": "2026-12-04",
+      "matches": 35
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-03",
-      "lastSuccess": "2026-12-03",
+      "checkedOn": "2026-12-04",
+      "lastSuccess": "2026-12-04",
       "matches": 4
     }
   ],
@@ -24,6 +24,24 @@
     }
   },
   "additions": [
+    {
+      "id": "2612.05264",
+      "title": "Three-Point Conformal Blocks in Type $A$ via Theta Bases and Laurent Phenomenon Algebras",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05264",
+      "repository": "arxiv",
+      "summary": "For each ordered triple of dominant integral weights of $\\mathrm{SL}_N$, we construct a theta basis of the tensor-invariant space adapted to the three-point conformal-block filtration at every level. We realize the conformal-block algebra as an upper Laurent phenomenon algebra and use its mutation charts in the construction. For $N\\ge3$, these charts identify the locus where all frozen sections are nonzero and the product of a torus with an open subset of the affine half-spin cone as intrinsic mirrors of one another. This comparison gives the theta functions on the conformal-block open set and computes their orders of vanishing along the…",
+      "tags": [
+        "clusters"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
     {
       "id": "2611.38705",
       "title": "Common Crystal Lattices and Upper Global Bases for Quantum Cluster Algebras",

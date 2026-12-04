@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "topic": "Laurent Phenomenon Algebras",
-  "checkedAt": "2026-12-03T07:26:53.746Z",
+  "checkedAt": "2026-12-04T14:54:11.900Z",
   "range": {
-    "from": "2026-11-03",
-    "through": "2026-12-03",
+    "from": "2026-11-04",
+    "through": "2026-12-04",
     "basis": "published-or-updated",
     "window": "calendar-month"
   },
@@ -15,21 +15,43 @@
       "name": "arXiv",
       "searchUrl": "https://arxiv.org/search/?query=%22Laurent+phenomenon+algebra%22+OR+%22LP+algebra%22&searchtype=all&abstracts=show&order=-announced_date_first&size=50",
       "status": "complete",
-      "checkedAt": "2026-12-03T07:26:53.746Z",
-      "lastSuccessAt": "2026-12-03T07:26:53.746Z",
-      "matchedCount": 2
+      "checkedAt": "2026-12-04T14:54:11.900Z",
+      "lastSuccessAt": "2026-12-04T14:54:11.900Z",
+      "matchedCount": 3
     },
     {
       "id": "hexagon",
       "name": "Hexagon",
       "searchUrl": "https://hexagonmath.org/search?q=Laurent&per_page=100",
       "status": "complete",
-      "checkedAt": "2026-12-03T07:26:53.746Z",
-      "lastSuccessAt": "2026-12-03T07:26:53.746Z",
+      "checkedAt": "2026-12-04T14:54:11.900Z",
+      "lastSuccessAt": "2026-12-04T14:54:11.900Z",
       "matchedCount": 3
     }
   ],
   "papers": [
+    {
+      "id": "arxiv:2612.05264",
+      "title": "Three-Point Conformal Blocks in Type $A$ via Theta Bases and Laurent Phenomenon Algebras",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "abstract": "For each ordered triple of dominant integral weights of $\\mathrm{SL}_N$, we construct a theta basis of the tensor-invariant space adapted to the three-point conformal-block filtration at every level. We realize the conformal-block algebra as an upper Laurent phenomenon algebra and use its mutation charts in the construction. For $N\\ge3$, these charts identify the locus where all frozen sections are nonzero and the product of a torus with an open subset of the affine half-spin cone as intrinsic mirrors of one another. This comparison gives the theta functions on the conformal-block open set and computes their orders of vanishing along the frozen divisors by tropicalizing Pfaffians multiplied by monomials. For $N\\ge4$, the threshold level, the least level at which a basis vector occurs, is $x-\\min\\{0,y,u\\}$ in three integral affine coordinates on the lattice indexing the basis. For each such $N$ we exhibit weights and a level at which dropping any one of the three resulting inequalities increases the lattice-point count. Gluing the three-point cones along a trivalent graph gives a toric degeneration of Manon's factorization algebra and a lattice-point formula for the dimensions of conformal blocks on stable pointed curves of arbitrary genus.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "activityDate": "2026-12-03",
+      "sources": [
+        {
+          "source": "arxiv",
+          "id": "2612.05264",
+          "versionId": "2612.05264v1",
+          "url": "https://arxiv.org/abs/2612.05264v1",
+          "published": "2026-12-03",
+          "updated": "2026-12-03"
+        }
+      ],
+      "labels": []
+    },
     {
       "id": "arxiv:2611.32571",
       "title": "Theta Functions and Intrinsic Mirrors of Laurent Phenomenon Algebras",
