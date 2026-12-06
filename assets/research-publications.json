@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-05",
+  "checkedOn": "2026-12-06",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-05",
-      "lastSuccess": "2026-12-05",
+      "checkedOn": "2026-12-06",
+      "lastSuccess": "2026-12-06",
       "matches": 35
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-05",
-      "lastSuccess": "2026-12-05",
-      "matches": 4
+      "checkedOn": "2026-12-06",
+      "lastSuccess": "2026-12-06",
+      "matches": 5
     }
   ],
   "revisions": {
@@ -24,6 +24,24 @@
     }
   },
   "additions": [
+    {
+      "id": "hexagon-2612.00540",
+      "title": "Lowest Terms of Kac Polynomials and the BPS Lie Algebra of a Quiver",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-06",
+      "updated": "2026-12-06",
+      "url": "https://hexagonmath.org/2612.00540v1",
+      "repository": "hexagon",
+      "summary": "We determine the lowest term of every nonzero Kac polynomial. The order of vanishing at zero is the sum of $1+(g-1)n$ over the vertices of positive dimension $n$ carrying $g>0$ loops, as conjectured by Hennecart. The coefficient in that degree is a root multiplicity for a loopless quiver obtained by compressing the original quiver along the dimension vector. After a choice of generators, these root spaces are the components of a quotient of the preprojective BPS Lie algebra. The proof uses a nilpotent framing in Hua's generating function. We show that the framed series at zero depends only on the framing dimensions and find the first degree…",
+      "tags": [
+        "representations"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
     {
       "id": "2612.05264",
       "title": "Three-Point Conformal Blocks in Type $A$ via Theta Bases and Laurent Phenomenon Algebras",
