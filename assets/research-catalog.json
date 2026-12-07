@@ -17,7 +17,6 @@
       "repository": "hexagon",
       "summary": "Constructs Laurent phenomenon algebra structures on half-spin Grassmannians and the Freudenthal variety, and compares their explicit mirror algebras and theta bases with intrinsic mirrors.",
       "tags": [
-        "clusters",
         "representations",
         "other"
       ],
@@ -89,8 +88,8 @@
       "summary": "Realizes several reductive branching algebras as Laurent phenomenon algebras and gives polyhedral formulas for branching multiplicities in specified cases.",
       "tags": [
         "representations",
-        "clusters",
-        "invariants"
+        "invariants",
+        "other"
       ],
       "journal": null,
       "journalUrl": null

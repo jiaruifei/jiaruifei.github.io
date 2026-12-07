@@ -1,4 +1,4 @@
-import {createRequest, mergePapers, parseArxiv, parseHexagon} from './lpa-sources.mjs';
+import {createRequest, matchesTopic, mergePapers, parseArxiv, parseHexagon} from './lpa-sources.mjs';
 
 const arxivQuery = '(au:"Jiarui Fei" OR au:"Jia Rui Fei" OR au:"Jia-Rui Fei" OR au:"Fei, Jiarui") AND cat:math.*';
 const orcid = '0000-0003-1927-109X';
@@ -63,15 +63,20 @@ export async function collectAuthorHexagon({request = createRequest()} = {}) {
 
 function inferredTopics({title, abstract}) {
   const text = title + ' ' + abstract;
+  const clusterTopic = /\b(?:cluster (?:algebras?|structures?|monomials?|characters?|seeds?)|cluster[- ]crystal)\b/i;
+  // An abstract can mention LP algebras in a comparison with a cluster-algebra paper.
+  const lpa = matchesTopic(title) || /\bLPAs?\b/.test(title) ||
+    (!clusterTopic.test(title) && matchesTopic('', abstract));
   const topics = [];
   if (/\b(?:quivers?|representations?|representation.theor\w+|crystals?|crystal (?:bases?|structures?)|cartan algebras?)\b/i.test(text)) {
     topics.push('representations');
   }
-  if (/\b(?:cluster (?:algebras?|structures?|monomials?|characters?|seeds?)|laurent phenomenon algebras?|cluster[- ]crystal)\b/i.test(text)) {
+  if (!lpa && clusterTopic.test(text)) {
     topics.push('clusters');
   }
   if (/\b(?:invariant theory|semi[- ]?invariants?)\b/i.test(text)) topics.push('invariants');
-  return topics.length ? topics : ['other'];
+  if (lpa || !topics.length) topics.push('other');
+  return topics;
 }
 
 function toCatalogPaper(paper, source) {
