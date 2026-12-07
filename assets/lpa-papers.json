@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "topic": "Laurent Phenomenon Algebras",
-  "checkedAt": "2026-12-06T15:41:45.201Z",
+  "checkedAt": "2026-12-07T19:39:08.578Z",
   "range": {
-    "from": "2026-11-06",
-    "through": "2026-12-06",
+    "from": "2026-11-07",
+    "through": "2026-12-07",
     "basis": "published-or-updated",
     "window": "calendar-month"
   },
@@ -15,8 +15,8 @@
       "name": "arXiv",
       "searchUrl": "https://arxiv.org/search/?query=%22Laurent+phenomenon+algebra%22+OR+%22LP+algebra%22&searchtype=all&abstracts=show&order=-announced_date_first&size=50",
       "status": "complete",
-      "checkedAt": "2026-12-06T15:41:45.201Z",
-      "lastSuccessAt": "2026-12-06T15:41:45.201Z",
+      "checkedAt": "2026-12-07T19:39:08.578Z",
+      "lastSuccessAt": "2026-12-07T19:39:08.578Z",
       "matchedCount": 3
     },
     {
@@ -24,12 +24,41 @@
       "name": "Hexagon",
       "searchUrl": "https://hexagonmath.org/search?q=Laurent&per_page=100",
       "status": "complete",
-      "checkedAt": "2026-12-06T15:41:45.201Z",
-      "lastSuccessAt": "2026-12-06T15:41:45.201Z",
-      "matchedCount": 3
+      "checkedAt": "2026-12-07T19:39:08.578Z",
+      "lastSuccessAt": "2026-12-07T19:39:08.578Z",
+      "matchedCount": 4
     }
   ],
   "papers": [
+    {
+      "id": "hexagon:2612.00632",
+      "title": "New Cluster Phenomena and Cluster Structures (I): Quiver Representations, Quantum Exchanges, and Operator Algebras, Nodal Bundles, Azumaya Algebras, and Finite Generation",
+      "authors": [
+        "Qiyue Tang"
+      ],
+      "abstract": "We study six settings for cluster structures and Laurent phenomenon algebras. For acyclic quivers over finite local rings, we classify locally free rigid representations by reduction and recover principal-coefficient cluster characters from locally free counts. For specified Grassmannian patterns of types A, D, and E, we construct graded planar models for quantum exchanges. We compute Shilov boundaries of positive-weight cluster-monomial completions and $C^*$-envelopes of joint seed realizations of the standard quantizations for finite ADE cluster algebras with principal coefficients. We construct upper cluster structures on section spaces of simple rank-two bundles of odd degree at least three on a nodal genus-one curve. At odd roots of unity we determine the centers of the quantizations and identify their smooth loci with the Azumaya loci. We construct Laurent phenomenon varieties with prescribed finite Brauer groups and compute minimum algebraic and holomorphic Azumaya degrees in an explicit cyclic family. Over a Noetherian unique factorization domain, we characterize finite generation of coordinate-face Laurent phenomenon algebras of rank at least three arising from convenient weighted homogeneous polynomials with irreducible coordinate faces. Finite generation holds exactly when a pure-power exponent is one.",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "activityDate": "2026-12-07",
+      "sources": [
+        {
+          "source": "hexagon",
+          "id": "2612.00632",
+          "versionId": "2612.00632v2",
+          "url": "https://hexagonmath.org/2612.00632v2",
+          "published": "2026-12-07",
+          "updated": "2026-12-07",
+          "labels": [
+            "Primarily AI-generated text",
+            "Human understanding: no parts"
+          ]
+        }
+      ],
+      "labels": [
+        "Primarily AI-generated text",
+        "Human understanding: no parts"
+      ]
+    },
     {
       "id": "arxiv:2612.05264",
       "title": "Three-Point Conformal Blocks in Type $A$ via Theta Bases and Laurent Phenomenon Algebras",

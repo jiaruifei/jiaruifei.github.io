@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-06",
+  "checkedOn": "2026-12-07",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-06",
-      "lastSuccess": "2026-12-06",
-      "matches": 35
+      "checkedOn": "2026-12-07",
+      "lastSuccess": "2026-12-07",
+      "matches": 36
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-06",
-      "lastSuccess": "2026-12-06",
+      "checkedOn": "2026-12-07",
+      "lastSuccess": "2026-12-07",
       "matches": 5
     }
   ],
@@ -38,6 +38,26 @@
       "summary": "We determine the lowest term of every nonzero Kac polynomial. The order of vanishing at zero is the sum of $1+(g-1)n$ over the vertices of positive dimension $n$ carrying $g>0$ loops, as conjectured by Hennecart. The coefficient in that degree is a root multiplicity for a loopless quiver obtained by compressing the original quiver along the dimension vector. After a choice of generators, these root spaces are the components of a quotient of the preprojective BPS Lie algebra. The proof uses a nilpotent framing in Hua's generating function. We show that the framed series at zero depends only on the framing dimensions and find the first degree…",
       "tags": [
         "representations"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
+    {
+      "id": "2612.06818",
+      "title": "Finite determinacy for two-term complexes over completed basic algebras",
+      "authors": [
+        "Jiarui Fei",
+        "Mohamad Haerizadeh",
+        "Toshiya Yurikusa"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-04",
+      "updated": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.06818",
+      "repository": "arxiv",
+      "summary": "We study two-term complexes of finitely generated projective modules over completed basic algebras through their finite-dimensional radical truncations. A two-term complex is determined up to homotopy equivalence by a single such truncation if and only if its self-extension space is finite-dimensional. In particular, every two-term presilting complex is finitely determined. At every determining level, truncation recovers the self-extension space. Moreover, a uniform determining level exists for the additive closure of any two-term complex with finite-dimensional self-extensions. We prove that a two-term presilting complex is silting…",
+      "tags": [
+        "other"
       ],
       "journal": null,
       "journalUrl": null
