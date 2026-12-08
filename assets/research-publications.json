@@ -57,7 +57,8 @@
       "repository": "arxiv",
       "summary": "We study two-term complexes of finitely generated projective modules over completed basic algebras through their finite-dimensional radical truncations. A two-term complex is determined up to homotopy equivalence by a single such truncation if and only if its self-extension space is finite-dimensional. In particular, every two-term presilting complex is finitely determined. At every determining level, truncation recovers the self-extension space. Moreover, a uniform determining level exists for the additive closure of any two-term complex with finite-dimensional self-extensions. We prove that a two-term presilting complex is silting…",
       "tags": [
-        "other"
+        "representations",
+        "homological-algebra"
       ],
       "journal": null,
       "journalUrl": null
@@ -75,7 +76,7 @@
       "repository": "arxiv",
       "summary": "For each ordered triple of dominant integral weights of $\\mathrm{SL}_N$, we construct a theta basis of the tensor-invariant space adapted to the three-point conformal-block filtration at every level. We realize the conformal-block algebra as an upper Laurent phenomenon algebra and use its mutation charts in the construction. For $N\\ge3$, these charts identify the locus where all frozen sections are nonzero and the product of a torus with an open subset of the affine half-spin cone as intrinsic mirrors of one another. This comparison gives the theta functions on the conformal-block open set and computes their orders of vanishing along the…",
       "tags": [
-        "other"
+        "lp-algebras"
       ],
       "journal": null,
       "journalUrl": null
@@ -113,7 +114,7 @@
       "repository": "arxiv",
       "summary": "We construct bases of upper Laurent phenomenon algebras over a field by minimizing Newton polytopes in a single seed. For any translation-invariant total order on the exponents, each least exponent $a$ that occurs determines a smallest Newton polytope $Q_a$. Choose one element with Newton polytope $Q_a$ and least term $x^a$ for each such $a$. These elements form a basis. In every reachable seed chart, every Gauss valuation takes a nonzero basis expansion to the minimum of its values on the nonzero summands. Suppose the algebra has Laurent coefficients and smooth spectrum over an algebraically closed field of characteristic zero. After…",
       "tags": [
-        "other"
+        "lp-algebras"
       ],
       "journal": null,
       "journalUrl": null
@@ -170,7 +171,8 @@
       "summary": "We identify the Cox ring of every Schubert variety in a symmetrizable Kac--Moody partial flag variety with an upper cluster algebra whose frozen variables are not inverted. The construction also applies to Bott--Samelson varieties for arbitrary words and to their normal projective birational contractions that preserve the standard affine chart. A line-bundle recursion determines the boundary coefficients of the exchange relations. In this mutation class, each nonzero positive simple-root operator and each nonzero stabilizing negative simple-root operator acts in a suitable seed as a monomial times a partial derivative in one frozen variable.…",
       "tags": [
         "representations",
-        "clusters"
+        "clusters",
+        "algebraic-geometry"
       ],
       "journal": null,
       "journalUrl": null

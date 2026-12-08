@@ -18,7 +18,8 @@
       "summary": "Constructs Laurent phenomenon algebra structures on half-spin Grassmannians and the Freudenthal variety, and compares their explicit mirror algebras and theta bases with intrinsic mirrors.",
       "tags": [
         "representations",
-        "other"
+        "lp-algebras",
+        "algebraic-geometry"
       ],
       "journal": null,
       "journalUrl": null
@@ -89,7 +90,7 @@
       "tags": [
         "representations",
         "invariants",
-        "other"
+        "lp-algebras"
       ],
       "journal": null,
       "journalUrl": null
@@ -103,7 +104,7 @@
       "updated": "2026-09-09",
       "url": "https://arxiv.org/abs/2609.10090",
       "summary": "Shows how syzygy and suspension act on cluster characters in 2-Calabi–Yau settings. Relates these actions to geometric twists on Grassmannians, positroid varieties, and unipotent cells without requiring mutation reachability.",
-      "tags": ["representations", "clusters"],
+      "tags": ["representations", "clusters", "algebraic-geometry"],
       "journal": null,
       "journalUrl": null
     },
@@ -120,7 +121,8 @@
       "summary": "Connects universal Schubert polynomials with geometric bases and characterizes when they become cluster monomials through a combinatorial condition.",
       "tags": [
         "clusters",
-        "representations"
+        "representations",
+        "algebraic-geometry"
       ],
       "journal": null,
       "journalUrl": null
@@ -160,7 +162,8 @@
       "tags": [
         "clusters",
         "invariants",
-        "representations"
+        "representations",
+        "combinatorics"
       ],
       "journal": null,
       "journalUrl": null
@@ -174,7 +177,7 @@
       "updated": "2026-11-03",
       "url": "https://arxiv.org/abs/2607.12458",
       "summary": "Computes dimensions, characteristic classes, and Euler characteristics of flag schemes of general quiver representations. Expresses parabolic Schubert coefficients using semi-invariants of auxiliary quivers and gives localization formulas.",
-      "tags": ["representations", "invariants", "other"],
+      "tags": ["representations", "invariants", "algebraic-geometry"],
       "journal": "International Mathematics Research Notices, to appear",
       "journalUrl": null
     },
@@ -251,7 +254,7 @@
       "repository": "arxiv",
       "summary": "Computes Mahler measures for 23 families of Laurent polynomials arising from Fano threefolds, connects special values with modular L-functions, and finds ten relations among these measures.",
       "tags": [
-        "other"
+        "number-theory"
       ],
       "journal": "Forum Mathematicum 33 (2021), no. 5, 1369–1401",
       "journalUrl": "https://doi.org/10.1515/forum-2020-0339"
@@ -283,7 +286,7 @@
       "updated": "2021-08-03",
       "url": "https://arxiv.org/abs/1909.10151",
       "summary": "Describes the Newton polytopes of F-polynomials and their restrictions to faces using stabilization functors. Determines facets for general representations of acyclic quivers and proves saturated support for rigid representations.",
-      "tags": ["representations", "clusters"],
+      "tags": ["representations", "clusters", "combinatorics"],
       "journal": "International Mathematics Research Notices 2023, no. 9, 7578–7615",
       "journalUrl": "https://doi.org/10.1093/imrn/rnab365"
     },
@@ -417,7 +420,8 @@
       "summary": "Uses orthogonal projection functors to relate moduli spaces of quiver representations to those for quivers with one fewer vertex, identifying blow-ups under suitable conditions and comparing stability and ample divisors.",
       "tags": [
         "representations",
-        "invariants"
+        "invariants",
+        "algebraic-geometry"
       ],
       "journal": null,
       "journalUrl": null

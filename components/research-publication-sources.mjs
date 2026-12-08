@@ -61,6 +61,13 @@ export async function collectAuthorHexagon({request = createRequest()} = {}) {
   return [...collected.values()];
 }
 
+const specificTopics = [
+  ['algebraic-geometry', /\b(?:algebraic geometry|(?:algebraic|flag|Schubert|Fano|toric|Calabi[- ]Yau) variet(?:y|ies)|Grassmannians?|Cox rings?|moduli (?:spaces?|stacks?|schemes?)|Fano (?:surfaces?|threefolds?|fourfolds?))\b/i],
+  ['number-theory', /\b(?:number theory|Mahler measures?|modular (?:forms?|L[- ]functions?)|Diophantine (?:equations?|approximation)|Galois representations?|arithmetic geometry)\b/i],
+  ['combinatorics', /\bcombinatorics\b/i],
+  ['homological-algebra', /\b(?:homological algebra|(?:derived|homotopy) categor(?:y|ies)|two[- ]term (?:silting |presilting )?complex(?:es)?|(?:pre)?silting (?:complex(?:es)?|objects?))\b/i]
+];
+
 function inferredTopics({title, abstract}) {
   const text = title + ' ' + abstract;
   const clusterTopic = /\b(?:cluster (?:algebras?|structures?|monomials?|characters?|seeds?)|cluster[- ]crystal)\b/i;
@@ -75,7 +82,11 @@ function inferredTopics({title, abstract}) {
     topics.push('clusters');
   }
   if (/\b(?:invariant theory|semi[- ]?invariants?)\b/i.test(text)) topics.push('invariants');
-  if (lpa || !topics.length) topics.push('other');
+  if (lpa) topics.push('lp-algebras');
+  const searchableText = text.replace(/[‐‑‒–—−]/g, '-');
+  for (const [topic, pattern] of specificTopics) {
+    if (pattern.test(searchableText)) topics.push(topic);
+  }
   return topics;
 }
 
