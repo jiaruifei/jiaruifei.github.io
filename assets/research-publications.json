@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-07",
+  "checkedOn": "2026-12-08",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-07",
-      "lastSuccess": "2026-12-07",
+      "checkedOn": "2026-12-08",
+      "lastSuccess": "2026-12-08",
       "matches": 36
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-07",
-      "lastSuccess": "2026-12-07",
+      "checkedOn": "2026-12-08",
+      "lastSuccess": "2026-12-08",
       "matches": 5
     }
   ],

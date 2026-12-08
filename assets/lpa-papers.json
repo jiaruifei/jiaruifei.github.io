@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "topic": "Laurent Phenomenon Algebras",
-  "checkedAt": "2026-12-07T19:39:08.578Z",
+  "checkedAt": "2026-12-08T18:31:29.504Z",
   "range": {
-    "from": "2026-11-07",
-    "through": "2026-12-07",
+    "from": "2026-11-08",
+    "through": "2026-12-08",
     "basis": "published-or-updated",
     "window": "calendar-month"
   },
@@ -15,8 +15,8 @@
       "name": "arXiv",
       "searchUrl": "https://arxiv.org/search/?query=%22Laurent+phenomenon+algebra%22+OR+%22LP+algebra%22&searchtype=all&abstracts=show&order=-announced_date_first&size=50",
       "status": "complete",
-      "checkedAt": "2026-12-07T19:39:08.578Z",
-      "lastSuccessAt": "2026-12-07T19:39:08.578Z",
+      "checkedAt": "2026-12-08T18:31:29.504Z",
+      "lastSuccessAt": "2026-12-08T18:31:29.504Z",
       "matchedCount": 3
     },
     {
@@ -24,8 +24,8 @@
       "name": "Hexagon",
       "searchUrl": "https://hexagonmath.org/search?q=Laurent&per_page=100",
       "status": "complete",
-      "checkedAt": "2026-12-07T19:39:08.578Z",
-      "lastSuccessAt": "2026-12-07T19:39:08.578Z",
+      "checkedAt": "2026-12-08T18:31:29.504Z",
+      "lastSuccessAt": "2026-12-08T18:31:29.504Z",
       "matchedCount": 4
     }
   ],
