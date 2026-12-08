@@ -76,7 +76,8 @@
       "repository": "arxiv",
       "summary": "For each ordered triple of dominant integral weights of $\\mathrm{SL}_N$, we construct a theta basis of the tensor-invariant space adapted to the three-point conformal-block filtration at every level. We realize the conformal-block algebra as an upper Laurent phenomenon algebra and use its mutation charts in the construction. For $N\\ge3$, these charts identify the locus where all frozen sections are nonzero and the product of a torus with an open subset of the affine half-spin cone as intrinsic mirrors of one another. This comparison gives the theta functions on the conformal-block open set and computes their orders of vanishing along the…",
       "tags": [
-        "lp-algebras"
+        "lp-algebras",
+        "algebraic-geometry"
       ],
       "journal": null,
       "journalUrl": null
@@ -114,7 +115,8 @@
       "repository": "arxiv",
       "summary": "We construct bases of upper Laurent phenomenon algebras over a field by minimizing Newton polytopes in a single seed. For any translation-invariant total order on the exponents, each least exponent $a$ that occurs determines a smallest Newton polytope $Q_a$. Choose one element with Newton polytope $Q_a$ and least term $x^a$ for each such $a$. These elements form a basis. In every reachable seed chart, every Gauss valuation takes a nonzero basis expansion to the minimum of its values on the nonzero summands. Suppose the algebra has Laurent coefficients and smooth spectrum over an algebraically closed field of characteristic zero. After…",
       "tags": [
-        "lp-algebras"
+        "lp-algebras",
+        "algebraic-geometry"
       ],
       "journal": null,
       "journalUrl": null

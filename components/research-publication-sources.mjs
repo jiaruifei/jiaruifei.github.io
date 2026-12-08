@@ -67,6 +67,7 @@ const specificTopics = [
   ['combinatorics', /\bcombinatorics\b/i],
   ['homological-algebra', /\b(?:homological algebra|(?:derived|homotopy) categor(?:y|ies)|two[- ]term (?:silting |presilting )?complex(?:es)?|(?:pre)?silting (?:complex(?:es)?|objects?))\b/i]
 ];
+const algebraicGeometrySelections = new Set(['2611.32571', '2612.05264']);
 
 function inferredTopics({title, abstract}) {
   const text = title + ' ' + abstract;
@@ -91,13 +92,18 @@ function inferredTopics({title, abstract}) {
 }
 
 function toCatalogPaper(paper, source) {
+  const id = catalogId(source);
+  const tags = inferredTopics(paper);
+  if (algebraicGeometrySelections.has(id) && !tags.includes('algebraic-geometry')) {
+    tags.push('algebraic-geometry');
+  }
   const summary = paper.abstract.length > 650 ? paper.abstract.slice(0, 650).replace(/\s+\S*$/, '') + '…' : paper.abstract;
   const doi = source.doi?.replace(/^https?:\/\/(?:dx\.)?doi\.org\//i, '');
   return {
-    id: catalogId(source), title: paper.title, authors: paper.authors,
+    id, title: paper.title, authors: paper.authors,
     year: Number(source.published.slice(0, 4)), submitted: source.published, updated: source.updated,
     url: source.source === 'arxiv' ? 'https://arxiv.org/abs/' + source.id : source.url,
-    repository: source.source, summary, tags: inferredTopics(paper), journal: null,
+    repository: source.source, summary, tags, journal: null,
     journalUrl: /^10\.\d{4,9}\/\S+$/i.test(doi || '') ? 'https://doi.org/' + doi : null
   };
 }
