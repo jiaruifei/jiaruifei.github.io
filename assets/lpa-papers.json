@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "topic": "Laurent Phenomenon Algebras",
-  "checkedAt": "2026-12-08T18:31:29.504Z",
+  "checkedAt": "2026-12-09T21:04:40.774Z",
   "range": {
-    "from": "2026-11-08",
-    "through": "2026-12-08",
+    "from": "2026-11-09",
+    "through": "2026-12-09",
     "basis": "published-or-updated",
     "window": "calendar-month"
   },
@@ -15,21 +15,44 @@
       "name": "arXiv",
       "searchUrl": "https://arxiv.org/search/?query=%22Laurent+phenomenon+algebra%22+OR+%22LP+algebra%22&searchtype=all&abstracts=show&order=-announced_date_first&size=50",
       "status": "complete",
-      "checkedAt": "2026-12-08T18:31:29.504Z",
-      "lastSuccessAt": "2026-12-08T18:31:29.504Z",
-      "matchedCount": 3
+      "checkedAt": "2026-12-09T21:04:40.774Z",
+      "lastSuccessAt": "2026-12-09T21:04:40.774Z",
+      "matchedCount": 4
     },
     {
       "id": "hexagon",
       "name": "Hexagon",
       "searchUrl": "https://hexagonmath.org/search?q=Laurent&per_page=100",
       "status": "complete",
-      "checkedAt": "2026-12-08T18:31:29.504Z",
-      "lastSuccessAt": "2026-12-08T18:31:29.504Z",
+      "checkedAt": "2026-12-09T21:04:40.774Z",
+      "lastSuccessAt": "2026-12-09T21:04:40.774Z",
       "matchedCount": 4
     }
   ],
   "papers": [
+    {
+      "id": "arxiv:2612.12820",
+      "title": "A ring-theoretic perspective on Laurent phenomenon algebras",
+      "authors": [
+        "Wanwan Jia",
+        "Fang Li"
+      ],
+      "abstract": "In this paper, we study the ring theoretic characterizations of Laurent phenomenon algebras (briefly, LP algebras). First, we obtain the unit group of LP algebras and show that all cluster variables are irreducible when all exchange polynomials are nontrivial. Second, we characterize the unique factorization of LP algebras through the Laurent phenomenon. Then, we give a criterion for a LP algebra to be a unique factorization domain. In addition, under the condition that the LP algebra is equal to its lower bound, we give a sufficient condition for the LP algebra to be a unique factorization domain. Finally, we show the unique factorization of upper LP algebras when the exchange polynomials are consistent with the corresponding exchange Laurent polynomials.",
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "activityDate": "2026-12-08",
+      "sources": [
+        {
+          "source": "arxiv",
+          "id": "2612.12820",
+          "versionId": "2612.12820v1",
+          "url": "https://arxiv.org/abs/2612.12820v1",
+          "published": "2026-12-08",
+          "updated": "2026-12-08"
+        }
+      ],
+      "labels": []
+    },
     {
       "id": "hexagon:2612.00632",
       "title": "New Cluster Phenomena and Cluster Structures (I): Quiver Representations, Quantum Exchanges, and Operator Algebras, Nodal Bundles, Azumaya Algebras, and Finite Generation",
