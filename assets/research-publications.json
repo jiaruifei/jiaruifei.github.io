@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-10",
+  "checkedOn": "2026-12-11",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-10",
-      "lastSuccess": "2026-12-10",
+      "checkedOn": "2026-12-11",
+      "lastSuccess": "2026-12-11",
       "matches": 36
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-10",
-      "lastSuccess": "2026-12-10",
-      "matches": 5
+      "checkedOn": "2026-12-11",
+      "lastSuccess": "2026-12-11",
+      "matches": 7
     }
   ],
   "revisions": {
@@ -24,6 +24,43 @@
     }
   },
   "additions": [
+    {
+      "id": "hexagon-2612.01222",
+      "title": "$\\tau$-Amalgamation of Quivers with Potential",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-11",
+      "updated": "2026-12-11",
+      "url": "https://hexagonmath.org/2612.01222v1",
+      "repository": "hexagon",
+      "summary": "We construct the \\emph{$\\tau$-amalgamation} of two Jacobi-finite quivers with potential along selected frozen vertices. When the common boundary Cartan matrix has only Dynkin or affine components, the result is Jacobi-finite with prescribed boundary representations. We use polynomial corrections on the affine components. Two orthogonal projections identify presentation weights whose general cokernels vanish at the frozen vertices with pairs of such weights for the factors and send general presentations of those weights to general pairs. For dimension vectors on two specified faces of a submodule Newton polytope, we identify the quiver…",
+      "tags": [
+        "representations",
+        "algebraic-geometry"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
+    {
+      "id": "hexagon-2612.01224",
+      "title": "Cluster Realization of Tensor Products of Crystals",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-11",
+      "updated": "2026-12-11",
+      "url": "https://hexagonmath.org/2612.01224v1",
+      "repository": "hexagon",
+      "summary": "We glue skew-symmetrizable seeds along frozen vertices with matching Cartan data. Each factor admits a reddening sequence. At each frozen vertex, the raising derivation, a source derivation at its partner, and their commutator form an \\(\\mathfrak{sl}_2\\)-triple. An integral shear identifies the lattice points satisfying the frozen source inequalities with the tensor product of the two factor crystals in the selected colors. When the selected Cartan matrix has finite type, the glued seed admits a reddening sequence, and these tropical points index its regular theta functions. A substitution using lowering operators on the second factor…",
+      "tags": [
+        "representations"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
     {
       "id": "hexagon-2612.00540",
       "title": "Lowest Terms of Kac Polynomials and the BPS Lie Algebra of a Quiver",
