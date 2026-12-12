@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "topic": "Laurent Phenomenon Algebras",
-  "checkedAt": "2026-12-11T23:34:17.751Z",
+  "checkedAt": "2026-12-12T22:14:43.918Z",
   "range": {
-    "from": "2026-11-11",
-    "through": "2026-12-11",
+    "from": "2026-11-12",
+    "through": "2026-12-12",
     "basis": "published-or-updated",
     "window": "calendar-month"
   },
@@ -15,8 +15,8 @@
       "name": "arXiv",
       "searchUrl": "https://arxiv.org/search/?query=%22Laurent+phenomenon+algebra%22+OR+%22LP+algebra%22&searchtype=all&abstracts=show&order=-announced_date_first&size=50",
       "status": "complete",
-      "checkedAt": "2026-12-11T23:34:17.751Z",
-      "lastSuccessAt": "2026-12-11T23:34:17.751Z",
+      "checkedAt": "2026-12-12T22:14:43.918Z",
+      "lastSuccessAt": "2026-12-12T22:14:43.918Z",
       "matchedCount": 4
     },
     {
@@ -24,9 +24,9 @@
       "name": "Hexagon",
       "searchUrl": "https://hexagonmath.org/search?q=Laurent&per_page=100",
       "status": "complete",
-      "checkedAt": "2026-12-11T23:34:17.751Z",
-      "lastSuccessAt": "2026-12-11T23:34:17.751Z",
-      "matchedCount": 4
+      "checkedAt": "2026-12-12T22:14:43.918Z",
+      "lastSuccessAt": "2026-12-12T22:14:43.918Z",
+      "matchedCount": 2
     }
   ],
   "papers": [
@@ -177,64 +177,6 @@
         }
       ],
       "labels": []
-    },
-    {
-      "id": "hexagon:2611.00284",
-      "title": "Positive bases and polytopes for Laurent phenomenon algebras",
-      "authors": [
-        "Qiyue Tang"
-      ],
-      "abstract": "We prove that the cluster monomials of every graph Laurent phenomenon algebra form an atomic positive basis. For every finite normalized Laurent phenomenon algebra over a unique factorization domain, we construct a simple lattice polytope with unimodular normal fan whose polar realizes the cluster complex. We also prove that cluster monomials form a basis of the upper algebra in the finite case. In particular, every linear Laurent phenomenon algebra admits such a polyhedral realization.",
-      "published": "2026-11-11",
-      "updated": "2026-11-11",
-      "activityDate": "2026-11-11",
-      "sources": [
-        {
-          "source": "hexagon",
-          "id": "2611.00284",
-          "versionId": "2611.00284v1",
-          "url": "https://hexagonmath.org/2611.00284v1",
-          "published": "2026-11-11",
-          "updated": "2026-11-11",
-          "labels": [
-            "Primarily AI-generated text",
-            "Human understanding: some parts"
-          ]
-        }
-      ],
-      "labels": [
-        "Primarily AI-generated text",
-        "Human understanding: some parts"
-      ]
-    },
-    {
-      "id": "hexagon:2611.00289",
-      "title": "Positivity for Weighted Linear Laurent Phenomenon Algebras",
-      "authors": [
-        "Qiyue Tang"
-      ],
-      "abstract": "We prove Laurent positivity for ordinary Laurent phenomenon algebras whose initial exchange polynomials are nonconstant affine linear polynomials with positive constant terms and nonnegative numerical coefficients.",
-      "published": "2026-11-11",
-      "updated": "2026-11-11",
-      "activityDate": "2026-11-11",
-      "sources": [
-        {
-          "source": "hexagon",
-          "id": "2611.00289",
-          "versionId": "2611.00289v1",
-          "url": "https://hexagonmath.org/2611.00289v1",
-          "published": "2026-11-11",
-          "updated": "2026-11-11",
-          "labels": [
-            "Primarily AI-generated text",
-            "Human understanding: some parts"
-          ]
-        }
-      ],
-      "labels": [
-        "Primarily AI-generated text",
-        "Human understanding: some parts"
-      ]
     }
   ]
 }

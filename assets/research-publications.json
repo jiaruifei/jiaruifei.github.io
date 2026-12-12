@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-11",
+  "checkedOn": "2026-12-12",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-11",
-      "lastSuccess": "2026-12-11",
+      "checkedOn": "2026-12-12",
+      "lastSuccess": "2026-12-12",
       "matches": 36
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-11",
-      "lastSuccess": "2026-12-11",
-      "matches": 7
+      "checkedOn": "2026-12-12",
+      "lastSuccess": "2026-12-12",
+      "matches": 9
     }
   ],
   "revisions": {
@@ -25,6 +25,42 @@
   },
   "additions": [
     {
+      "id": "hexagon-2612.01376",
+      "title": "A Positive Partition Refinement of Kac Polynomials",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-12",
+      "updated": "2026-12-12",
+      "url": "https://hexagonmath.org/2612.01376v1",
+      "repository": "hexagon",
+      "summary": "We refine the Kac polynomial of a finite quiver by recording the partitions at the vertices with loops in Hua's formula. We prove that each summand has nonnegative integer coefficients. More precisely, it is the Hilbert series of a space of polynomials defined by graph cuts and vanishing conditions along diagonals, with the grading reversed and shifted. Iterated residues give a perfect pairing between the component in the highest degree allowed by the cuts and a multigraded component of the Borcherds--Bozec Lie algebra. For loopless quivers this gives elementary proofs of Kac's positivity and constant-term conjectures from Hua's formula. In…",
+      "tags": [
+        "representations"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
+    {
+      "id": "hexagon-2612.01375",
+      "title": "Cluster $R$-Matrices, Theta Bases, and Affine Coenergy",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-12",
+      "updated": "2026-12-12",
+      "url": "https://hexagonmath.org/2612.01375v1",
+      "repository": "hexagon",
+      "summary": "For a full $\\tau$-amalgamation with a reddening sequence, we construct a cluster $R$-matrix reversing the order of the factors. In finite boundary type we compute its action on the coupled theta basis. For a simply connected semisimple group $G$, we invert the $R$-matrix for the opposite order and restore the colors. This gives $(g,h)\\mapsto(gh^{-1}g,g)$ on $G\\times G$. We determine the fixed algebra of every nonzero power. In affine type we compute local coenergy from a single principal $F$-polynomial and a weight correction. We characterize the coenergies obtained by tropicalizing a monomial times a polynomial and recover the monomial and…",
+      "tags": [
+        "representations"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
+    {
       "id": "hexagon-2612.01222",
       "title": "$\\tau$-Amalgamation of Quivers with Potential",
       "authors": [
@@ -32,8 +68,8 @@
       ],
       "year": 2026,
       "submitted": "2026-12-11",
-      "updated": "2026-12-11",
-      "url": "https://hexagonmath.org/2612.01222v1",
+      "updated": "2026-12-12",
+      "url": "https://hexagonmath.org/2612.01222v2",
       "repository": "hexagon",
       "summary": "We construct the \\emph{$\\tau$-amalgamation} of two Jacobi-finite quivers with potential along selected frozen vertices. When the common boundary Cartan matrix has only Dynkin or affine components, the result is Jacobi-finite with prescribed boundary representations. We use polynomial corrections on the affine components. Two orthogonal projections identify presentation weights whose general cokernels vanish at the frozen vertices with pairs of such weights for the factors and send general presentations of those weights to general pairs. For dimension vectors on two specified faces of a submodule Newton polytope, we identify the quiver…",
       "tags": [
@@ -51,12 +87,13 @@
       ],
       "year": 2026,
       "submitted": "2026-12-11",
-      "updated": "2026-12-11",
-      "url": "https://hexagonmath.org/2612.01224v1",
+      "updated": "2026-12-12",
+      "url": "https://hexagonmath.org/2612.01224v2",
       "repository": "hexagon",
-      "summary": "We glue skew-symmetrizable seeds along frozen vertices with matching Cartan data. Each factor admits a reddening sequence. At each frozen vertex, the raising derivation, a source derivation at its partner, and their commutator form an \\(\\mathfrak{sl}_2\\)-triple. An integral shear identifies the lattice points satisfying the frozen source inequalities with the tensor product of the two factor crystals in the selected colors. When the selected Cartan matrix has finite type, the glued seed admits a reddening sequence, and these tropical points index its regular theta functions. A substitution using lowering operators on the second factor…",
+      "summary": "We construct a cluster seed whose boundary operators realize the tensor product rule for crystals. We start with two skew-symmetrizable seeds that admit reddening sequences and have exact sink--source pairs at every frozen vertex. For each selected color we make the left frozen vertex mutable and retain the right one. When the Cartan and symmetrizing data agree on these colors, an integral shear identifies the points satisfying the glued source inequalities with pairs of regular tropical points of the factors. If the selected Cartan matrix has finite type, the glued seed admits a reddening sequence. Its regular theta functions give a…",
       "tags": [
-        "representations"
+        "representations",
+        "clusters"
       ],
       "journal": null,
       "journalUrl": null
