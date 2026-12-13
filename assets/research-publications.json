@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-12",
+  "checkedOn": "2026-12-13",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-12",
-      "lastSuccess": "2026-12-12",
+      "checkedOn": "2026-12-13",
+      "lastSuccess": "2026-12-13",
       "matches": 36
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-12",
-      "lastSuccess": "2026-12-12",
-      "matches": 9
+      "checkedOn": "2026-12-13",
+      "lastSuccess": "2026-12-13",
+      "matches": 11
     }
   ],
   "revisions": {
@@ -24,6 +24,44 @@
     }
   },
   "additions": [
+    {
+      "id": "hexagon-2612.01572",
+      "title": "Mahler Entropy of Cluster Maps and Cluster Algebras",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-13",
+      "updated": "2026-12-13",
+      "url": "https://hexagonmath.org/2612.01572v1",
+      "repository": "hexagon",
+      "summary": "We prove Hone's conjecture that Mahler entropy equals algebraic entropy for coefficient-free skew-symmetrizable cluster algebras. The common entropy is finite precisely for finite mutation type. For a single cluster map the conjectured equality fails even when degrees grow exponentially and Mahler measures grow quadratically. We prove that regularized Mahler entropy exists in every seed. For maps of positive algebraic entropy, the ratio of regularized Mahler entropy to algebraic entropy takes finitely many values as the seed varies. A finite procedure selects the initial seed or a neighbor where the measures are comparable to the degrees, so…",
+      "tags": [
+        "representations",
+        "clusters",
+        "number-theory"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
+    {
+      "id": "hexagon-2612.01550",
+      "title": "Manin's Conjecture for Split Quartic del Pezzo Surfaces via Cluster Coordinates",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-13",
+      "updated": "2026-12-13",
+      "url": "https://hexagonmath.org/2612.01550v1",
+      "repository": "hexagon",
+      "summary": "We prove Manin's conjecture with Peyre's constant for split quartic del Pezzo surfaces over $\\mathbb Q$. For any fixed anticanonical embedding we give the first four terms in the asymptotic count of rational points of bounded height off the sixteen lines. We also express the second coefficient in terms of the divisor of these lines. The proof uses a seed of type $D_4$ in the Cox ring. We choose two conic pencils of small height and evaluate the four mutable variables as greatest common divisors. The exchange relations give coordinates for six further pencils. Comparing their heights bounds the product of the two largest divisors, which…",
+      "tags": [
+        "algebraic-geometry"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
     {
       "id": "hexagon-2612.01376",
       "title": "A Positive Partition Refinement of Kac Polynomials",
