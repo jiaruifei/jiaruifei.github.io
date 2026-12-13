@@ -67,7 +67,11 @@ const specificTopics = [
   ['combinatorics', /\bcombinatorics\b/i],
   ['homological-algebra', /\b(?:homological algebra|(?:derived|homotopy) categor(?:y|ies)|two[- ]term (?:silting |presilting )?complex(?:es)?|(?:pre)?silting (?:complex(?:es)?|objects?))\b/i]
 ];
-const algebraicGeometrySelections = new Set(['2611.32571', '2612.05264']);
+const algebraicGeometryOverrides = new Map([
+  ['2611.32571', true],
+  ['2612.05264', true],
+  ['hexagon-2612.01222', false]
+]);
 
 function inferredTopics({title, abstract}) {
   const text = title + ' ' + abstract;
@@ -93,8 +97,9 @@ function inferredTopics({title, abstract}) {
 
 function toCatalogPaper(paper, source) {
   const id = catalogId(source);
-  const tags = inferredTopics(paper);
-  if (algebraicGeometrySelections.has(id) && !tags.includes('algebraic-geometry')) {
+  const geometryOverride = algebraicGeometryOverrides.get(id);
+  const tags = inferredTopics(paper).filter(tag => tag !== 'algebraic-geometry' || geometryOverride !== false);
+  if (geometryOverride === true && !tags.includes('algebraic-geometry')) {
     tags.push('algebraic-geometry');
   }
   const summary = paper.abstract.length > 650 ? paper.abstract.slice(0, 650).replace(/\s+\S*$/, '') + '…' : paper.abstract;
