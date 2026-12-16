@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-15",
+  "checkedOn": "2026-12-16",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-15",
-      "lastSuccess": "2026-12-15",
+      "checkedOn": "2026-12-16",
+      "lastSuccess": "2026-12-16",
       "matches": 39
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-15",
-      "lastSuccess": "2026-12-15",
+      "checkedOn": "2026-12-16",
+      "lastSuccess": "2026-12-16",
       "matches": 12
     }
   ],
@@ -82,16 +82,16 @@
     },
     {
       "id": "hexagon-2612.01550",
-      "title": "Manin's Conjecture for Split Quartic del Pezzo Surfaces via Cluster Coordinates",
+      "title": "Manin's Conjecture and Height Zeta Functions on the Blow-up of Projective n-Space at n+3 Points",
       "authors": [
         "Jiarui Fei"
       ],
       "year": 2026,
       "submitted": "2026-12-13",
-      "updated": "2026-12-13",
-      "url": "https://hexagonmath.org/2612.01550v1",
+      "updated": "2026-12-16",
+      "url": "https://hexagonmath.org/2612.01550v2",
       "repository": "hexagon",
-      "summary": "We prove Manin's conjecture with Peyre's constant for split quartic del Pezzo surfaces over $\\mathbb Q$. For any fixed anticanonical embedding we give the first four terms in the asymptotic count of rational points of bounded height off the sixteen lines. We also express the second coefficient in terms of the divisor of these lines. The proof uses a seed of type $D_4$ in the Cox ring. We choose two conic pencils of small height and evaluate the four mutable variables as greatest common divisors. The exchange relations give coordinates for six further pencils. Comparing their heights bounds the product of the two largest divisors, which…",
+      "summary": "Let $X$ be the blow-up of $\\PP^n_\\Q$ at $n+3$ rational points in linear general position, with $n\\ge2$. We prove Manin's conjecture with Peyre's constant and adelic equidistribution for every continuous anticanonical metric. We count on the complement of the divisors defined by the half-spin generators of the Cox ring. For H\\\"older metrics the count up to height $B$ is $B$ times a polynomial of degree $n+3$ in $\\log B$, with a power-saving error. We determine all its coefficients. The first five are given by local integrals. Rational fibres of pencils first contribute to the sixth, which for a split quartic del Pezzo surface is the constant…",
       "tags": [
         "algebraic-geometry"
       ],
