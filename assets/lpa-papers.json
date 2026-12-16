@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "topic": "Laurent Phenomenon Algebras",
-  "checkedAt": "2026-12-15T01:50:10.506Z",
+  "checkedAt": "2026-12-16T02:21:54.713Z",
   "range": {
-    "from": "2026-11-15",
-    "through": "2026-12-15",
+    "from": "2026-11-16",
+    "through": "2026-12-16",
     "basis": "published-or-updated",
     "window": "calendar-month"
   },
@@ -15,21 +15,47 @@
       "name": "arXiv",
       "searchUrl": "https://arxiv.org/search/?query=%22Laurent+phenomenon+algebra%22+OR+%22LP+algebra%22&searchtype=all&abstracts=show&order=-announced_date_first&size=50",
       "status": "complete",
-      "checkedAt": "2026-12-15T01:50:10.506Z",
-      "lastSuccessAt": "2026-12-15T01:50:10.506Z",
-      "matchedCount": 4
+      "checkedAt": "2026-12-16T02:21:54.713Z",
+      "lastSuccessAt": "2026-12-16T02:21:54.713Z",
+      "matchedCount": 5
     },
     {
       "id": "hexagon",
       "name": "Hexagon",
       "searchUrl": "https://hexagonmath.org/search?q=Laurent&per_page=100",
       "status": "complete",
-      "checkedAt": "2026-12-15T01:50:10.506Z",
-      "lastSuccessAt": "2026-12-15T01:50:10.506Z",
+      "checkedAt": "2026-12-16T02:21:54.713Z",
+      "lastSuccessAt": "2026-12-16T02:21:54.713Z",
       "matchedCount": 2
     }
   ],
   "papers": [
+    {
+      "id": "arxiv:2612.23147",
+      "title": "Laurent Phenomenon Algebras for Cosmology",
+      "authors": [
+        "Mattia Capuano",
+        "Livia Ferro",
+        "Tomasz Lukowski",
+        "Alessandro Palazio",
+        "Yao-Qi Zhang"
+      ],
+      "abstract": "We study symbol alphabets of cosmological wavefunction coefficients of conformally coupled scalars in power-law Friedmann--Robertson--Walker cosmologies and establish their relation to graph Laurent phenomenon (LP) algebras, a generalisation of cluster algebras. For wavefunctions associated with general graphs, the symbol letters are energy variables associated with tubes on the extended graph, and their compatibility structure constrains the allowed words in the symbol. We show that maximal compatible collections of tubes can be mapped to clusters of a graph LP algebra constructed on the double extended graph. Moreover, the clusters lie on the vertices of the graph associahedron of the line graph of the extended graph. We then construct a kinematic specialisation that maps LP cluster variables to physical symbol letters and LP exchange relations to quadratic identities among them. This provides an algebraic interpretation of total compatibility for general cosmological wavefunctions. The construction yields a rank-$(2n+2L-3)$ LP algebra for any $n$-site $L$-loop graph, recovering the $A_{2n-3}$ cluster algebra structure for an $n$-site chain and the $B_{2n-1}$ cluster algebra structure for an $n$-gon diagram.",
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "activityDate": "2026-12-14",
+      "sources": [
+        {
+          "source": "arxiv",
+          "id": "2612.23147",
+          "versionId": "2612.23147v1",
+          "url": "https://arxiv.org/abs/2612.23147v1",
+          "published": "2026-12-14",
+          "updated": "2026-12-14"
+        }
+      ],
+      "labels": []
+    },
     {
       "id": "arxiv:2612.12820",
       "title": "A ring-theoretic perspective on Laurent phenomenon algebras",
