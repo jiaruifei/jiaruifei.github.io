@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-16",
+  "checkedOn": "2026-12-17",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-16",
-      "lastSuccess": "2026-12-16",
+      "checkedOn": "2026-12-17",
+      "lastSuccess": "2026-12-17",
       "matches": 39
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-16",
-      "lastSuccess": "2026-12-16",
-      "matches": 12
+      "checkedOn": "2026-12-17",
+      "lastSuccess": "2026-12-17",
+      "matches": 13
     }
   ],
   "revisions": {
@@ -24,6 +24,24 @@
     }
   },
   "additions": [
+    {
+      "id": "hexagon-2612.03029",
+      "title": "Zamolodchikov Integrability, Scattering and Laurent Positivity in Affine--Finite $T$-Systems",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-16",
+      "updated": "2026-12-16",
+      "url": "https://hexagonmath.org/2612.03029v2",
+      "repository": "hexagon",
+      "summary": "Cluster algebra, $T$-system, Zamolodchikov integrability",
+      "tags": [
+        "clusters"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
     {
       "id": "hexagon-2612.02372",
       "title": "Manin's Conjecture and Height Zeta Functions on the Blow-up of Projective n-Space at n+2 Points",
