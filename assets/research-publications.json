@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-17",
+  "checkedOn": "2026-12-18",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-17",
-      "lastSuccess": "2026-12-17",
+      "checkedOn": "2026-12-18",
+      "lastSuccess": "2026-12-18",
       "matches": 39
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-17",
-      "lastSuccess": "2026-12-17",
-      "matches": 13
+      "checkedOn": "2026-12-18",
+      "lastSuccess": "2026-12-18",
+      "matches": 14
     }
   ],
   "revisions": {
@@ -24,6 +24,24 @@
     }
   },
   "additions": [
+    {
+      "id": "hexagon-2612.03361",
+      "title": "Mahler Measure and the Quadratic Gap for Laurent Maps",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-17",
+      "updated": "2026-12-17",
+      "url": "https://hexagonmath.org/2612.03361v1",
+      "repository": "hexagon",
+      "summary": "Let $F$ be a birational self-map of a torus over $\\Q$ with coordinates $x$, logarithmic Jacobian $\\pm1$ and integral Laurent iterates in both directions. Write $M_n$ for the logarithmic Mahler measure of the sum of the coordinates of $F^n$. The coordinates satisfy linear recurrences over the fixed field if and only if $\\deg F^n$ and $M_n$ are subquadratic along possibly different subsequences. If $F$ preserves a Krull domain $A$ with $\\Z[x]\\subseteq A\\subseteq\\Z[x^{\\pm1}]$ and $A^\\times=\\{\\pm1\\}$, either test suffices and $\\deg F^n$ and $1+M_n$ have the same exponential growth rate. In every dimension the degree grows at most linearly or at…",
+      "tags": [
+        "number-theory"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
     {
       "id": "hexagon-2612.03029",
       "title": "Zamolodchikov Integrability, Scattering and Laurent Positivity in Affine--Finite $T$-Systems",
@@ -352,13 +370,14 @@
       ],
       "year": 2026,
       "submitted": "2026-11-21",
-      "updated": "2026-12-01",
-      "url": "https://hexagonmath.org/2611.00816v2",
+      "updated": "2026-12-18",
+      "url": "https://hexagonmath.org/2611.00816v3",
       "repository": "hexagon",
-      "summary": "For each finite node $r$ of an affine Dynkin diagram, we identify the Cartan algebra of the restricted Kirillov--Reshetikhin (KR) current modules with the Cox ring of an affine Schubert variety. Applying our {crystal cluster theory} to the Schubert seed, we realize the finite crystal in each Cartan degree on the labels of regular theta functions. To recover color $0$ in untwisted type, we translate the loop parameter. Each raising or lowering generator then acts in a suitable chart as a monomial times a partial derivative with respect to a frozen variable. In four twisted families we obtain the affine arrows by transposing untwisted seeds,…",
+      "summary": "For each affine type and finite node $r$, we construct a rational polytope $\\mathscr P_r$ whose dilates realize the full Kirillov--Reshetikhin (KR) crystals. For every width $s\\ge1$ the vertices of $B^{r,s}$ are the lattice points of $s\\mathscr P_r$. We identify the Cartan algebra of the restricted KR current modules with the Cox ring of an affine Schubert variety. Our \\emph{crystal cluster theory} gives the finite arrows on the labels of regular theta functions. In untwisted type we translate the loop parameter and find a cluster chart for each affine Chevalley generator. In that chart the generator acts as a monomial times a partial…",
       "tags": [
         "representations",
-        "clusters"
+        "clusters",
+        "algebraic-geometry"
       ],
       "journal": null,
       "journalUrl": null
