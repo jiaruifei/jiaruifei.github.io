@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-18",
+  "checkedOn": "2026-12-19",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-18",
-      "lastSuccess": "2026-12-18",
+      "checkedOn": "2026-12-19",
+      "lastSuccess": "2026-12-19",
       "matches": 39
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-18",
-      "lastSuccess": "2026-12-18",
-      "matches": 14
+      "checkedOn": "2026-12-19",
+      "lastSuccess": "2026-12-19",
+      "matches": 15
     }
   ],
   "revisions": {
@@ -24,6 +24,25 @@
     }
   },
   "additions": [
+    {
+      "id": "hexagon-2612.03887",
+      "title": "Cluster Algebras, Fusion Products, and the $X=M$ Conjecture",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-18",
+      "updated": "2026-12-18",
+      "url": "https://hexagonmath.org/2612.03887v2",
+      "repository": "hexagon",
+      "summary": "We prove the classically restricted $X=M$ conjecture in the seven exceptional affine types, completing its proof in all affine types. For arbitrary tensor products of Kirillov--Reshetikhin crystals the coenergy character equals the graded character of the fusion product. Our proof in exceptional types uses two theta bases and divisibility of leading exponents. In every affine type we filter cyclic quantum tensor products by counting occurrences of the affine raising generator. The associated graded module is independent of the spectral parameters and specializes to the fusion product.",
+      "tags": [
+        "representations",
+        "clusters"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
     {
       "id": "hexagon-2612.03361",
       "title": "Mahler Measure and the Quadratic Gap for Laurent Maps",
