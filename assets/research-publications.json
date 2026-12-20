@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-19",
+  "checkedOn": "2026-12-20",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-19",
-      "lastSuccess": "2026-12-19",
+      "checkedOn": "2026-12-20",
+      "lastSuccess": "2026-12-20",
       "matches": 39
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-19",
-      "lastSuccess": "2026-12-19",
-      "matches": 15
+      "checkedOn": "2026-12-20",
+      "lastSuccess": "2026-12-20",
+      "matches": 17
     }
   ],
   "revisions": {
@@ -24,6 +24,42 @@
     }
   },
   "additions": [
+    {
+      "id": "hexagon-2612.04661",
+      "title": "Quadratic Growth and Conserved Quantities in Affine--Affine $T$-Systems",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-20",
+      "updated": "2026-12-20",
+      "url": "https://hexagonmath.org/2612.04661v1",
+      "repository": "hexagon",
+      "summary": "We prove the conjecture of Galashin and Pylyavskyy on quadratic growth of logarithms in affine--affine $T$-systems. For positive initial data, the coordinate logarithms divided by the square of time converge in both time directions to the same positive multiple of the common Perron vector. We determine the minimum of this coefficient and recover the limiting Newton polytopes from its asymptotics along rays in logarithmic coordinates. The proof applies to symmetrizable pairs and uses no classification. A rational function satisfies a linear recurrence precisely when it is homogeneous of degree zero for the Perron labeling and its forward…",
+      "tags": [
+        "clusters"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
+    {
+      "id": "hexagon-2612.04780",
+      "title": "Yangians, Kac polynomials and the BPS Lie algebra",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-20",
+      "updated": "2026-12-20",
+      "url": "https://hexagonmath.org/2612.04780v1",
+      "repository": "hexagon",
+      "summary": "We prove the Poincar\\'e--Birkhoff--Witt (PBW) theorem for the Yangian of the derived algebra of a simply laced Kac--Moody algebra of finite rank. In the classical limit the multiplicity of a negative root in mode degree $k$ is the sum of the first $k+1$ coefficients of its Kac polynomial. The kernel of mode lowering on the negative half is isomorphic to the BPS Lie algebra of the tripled quiver. For arbitrary finite quivers, two bounds on the order of vanishing along cuts give the Kac and absolutely cuspidal polynomials. We classify the finitely presented current algebras of derived Kac--Moody algebras with symmetric Cartan matrix of finite…",
+      "tags": [
+        "representations"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
     {
       "id": "hexagon-2612.03887",
       "title": "Cluster Algebras, Fusion Products, and the $X=M$ Conjecture",
