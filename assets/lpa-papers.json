@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "topic": "Laurent Phenomenon Algebras",
-  "checkedAt": "2026-12-20T12:21:39.261Z",
+  "checkedAt": "2026-12-21T15:27:44.593Z",
   "range": {
-    "from": "2026-11-20",
-    "through": "2026-12-20",
+    "from": "2026-11-21",
+    "through": "2026-12-21",
     "basis": "published-or-updated",
     "window": "calendar-month"
   },
@@ -15,21 +15,44 @@
       "name": "arXiv",
       "searchUrl": "https://arxiv.org/search/?query=%22Laurent+phenomenon+algebra%22+OR+%22LP+algebra%22&searchtype=all&abstracts=show&order=-announced_date_first&size=50",
       "status": "complete",
-      "checkedAt": "2026-12-20T12:21:39.261Z",
-      "lastSuccessAt": "2026-12-20T12:21:39.261Z",
-      "matchedCount": 5
+      "checkedAt": "2026-12-21T15:27:44.593Z",
+      "lastSuccessAt": "2026-12-21T15:27:44.593Z",
+      "matchedCount": 6
     },
     {
       "id": "hexagon",
       "name": "Hexagon",
       "searchUrl": "https://hexagonmath.org/search?q=Laurent&per_page=100",
       "status": "complete",
-      "checkedAt": "2026-12-20T12:21:39.261Z",
-      "lastSuccessAt": "2026-12-20T12:21:39.261Z",
+      "checkedAt": "2026-12-21T15:27:44.593Z",
+      "lastSuccessAt": "2026-12-21T15:27:44.593Z",
       "matchedCount": 2
     }
   ],
   "papers": [
+    {
+      "id": "arxiv:2612.29994",
+      "title": "Bhargava Cubes and Laurent Phenomenon Algebras",
+      "authors": [
+        "Jiarui Fei",
+        "Chenxin Xue"
+      ],
+      "abstract": "We construct a rank-five Laurent phenomenon algebra on Bhargava cubes and describe its 192 clusters by marked paths. For each discriminant $-4d<0$ and each prescribed bound on the number of factors, we choose positive integral representatives of all projective classes with positive definite forms in a single fibre of the frozen variables. Coordinatewise multiplication relative to an identity cube then computes Bhargava composition in every cluster. Fixing a second frozen boundary at any of three adjacent corners gives Gauss composition. We characterize the identity cubes for which the three laws admit simultaneous integral representatives whose diagonal product is the identity cube itself. A homogeneity criterion for positive Laurent expansions detects the two-dimensional torus on which multiplication is independent of the cluster. It reduces the diagonal equality to a test on six cluster variables.",
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "activityDate": "2026-12-18",
+      "sources": [
+        {
+          "source": "arxiv",
+          "id": "2612.29994",
+          "versionId": "2612.29994v1",
+          "url": "https://arxiv.org/abs/2612.29994v1",
+          "published": "2026-12-18",
+          "updated": "2026-12-18"
+        }
+      ],
+      "labels": []
+    },
     {
       "id": "arxiv:2612.23147",
       "title": "Laurent Phenomenon Algebras for Cosmology",
