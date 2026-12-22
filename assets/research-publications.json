@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-21",
+  "checkedOn": "2026-12-22",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-21",
-      "lastSuccess": "2026-12-21",
-      "matches": 40
+      "checkedOn": "2026-12-22",
+      "lastSuccess": "2026-12-22",
+      "matches": 41
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-21",
-      "lastSuccess": "2026-12-21",
-      "matches": 18
+      "checkedOn": "2026-12-22",
+      "lastSuccess": "2026-12-22",
+      "matches": 19
     }
   ],
   "revisions": {
@@ -24,6 +24,24 @@
     }
   },
   "additions": [
+    {
+      "id": "hexagon-2612.05932",
+      "title": "Polynomial Mahler Growth and Scaling Symmetries",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://hexagonmath.org/2612.05932v1",
+      "repository": "hexagon",
+      "summary": "We study birational maps with a unipotent scaling symmetry that preserve logarithmic volume up to sign and a Krull domain of integral Laurent polynomials with units $\\pm1$. We require a first integral on the quotient satisfying a Newton polytope condition, equivalent to nonnegative Kodaira dimension of the generic fiber over the field of periodic functions. For a Laurent orbit, bounded scaling weights characterize periodicity. If the weights have maximal degree $s>0$ in time, degree and logarithmic Mahler measure grow with exponent $2\\lceil s/2\\rceil$. One linear functional gives the leading Mahler coefficients of homogeneous orbits at all…",
+      "tags": [
+        "number-theory"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
     {
       "id": "hexagon-2612.05178",
       "title": "Exponential Mahler Growth of Laurent Maps",
@@ -38,6 +56,26 @@
       "summary": "Let $F$ be a birational map over $\\Q$ preserving a Krull domain of integral Laurent polynomials that contains the coordinates and has only the units $\\pm1$. If the degree of a rational function over $\\Q$ grows exponentially under iteration, its logarithmic Mahler measure is comparable to its degree along every subsequence of integral Laurent iterates in any fixed birational chart over $\\Q$. For dominant maps with nonzero constant logarithmic Jacobian, we show that at exponential scales dominating the degree, the normalized Ronkin functions converge if and only if the normalized weight functions converge. Suppose the iterates are Laurent and…",
       "tags": [
         "number-theory"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
+    {
+      "id": "2612.32700",
+      "title": "Positive Cluster Formulas for the Brylinski--Kostant Filtration",
+      "authors": [
+        "JiaRui Fei",
+        "Minruo Zhang"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-20",
+      "updated": "2026-12-20",
+      "url": "https://arxiv.org/abs/2612.32700",
+      "repository": "arxiv",
+      "summary": "The Brylinski--Kostant filtration gives a graded multiplicity at each weight. We ask when a given crystal string first occurs as the leading string of a vector in this filtration. In every finite type we recover this first degree from the flag seed by a positive expression involving the principal $F$-polynomial of a single cluster monomial. On an extension of the seed the degree is the order of a quotient of two compatible principal $F$-polynomials. For a fixed reduced word the construction has polynomial size in the height bound $H$, uniformly in the highest weight. After fixed monomial substitutions, recovering the graded multiplicity from…",
+      "tags": [
+        "representations",
+        "clusters"
       ],
       "journal": null,
       "journalUrl": null
@@ -424,10 +462,10 @@
       ],
       "year": 2026,
       "submitted": "2026-11-24",
-      "updated": "2026-11-29",
+      "updated": "2026-12-20",
       "url": "https://arxiv.org/abs/2611.32571",
       "repository": "arxiv",
-      "summary": "We construct bases of upper Laurent phenomenon algebras over a field by minimizing Newton polytopes in a single seed. For any translation-invariant total order on the exponents, each least exponent $a$ that occurs determines a smallest Newton polytope $Q_a$. Choose one element with Newton polytope $Q_a$ and least term $x^a$ for each such $a$. These elements form a basis. In every reachable seed chart, every Gauss valuation takes a nonzero basis expansion to the minimum of its values on the nonzero summands. Suppose the algebra has Laurent coefficients and smooth spectrum over an algebraically closed field of characteristic zero. After…",
+      "summary": "Fix a seed of an upper Laurent phenomenon algebra over a field and a translation-invariant total order on its exponent lattice. We prove that the Newton polytopes of elements with a common least term $x^a$ have a smallest member $Q_a$. Choosing one element with least term $x^a$ and polytope $Q_a$ for each such $a$ gives a basis. In every reachable seed, the Gauss valuation of a nonzero sum in this basis is the minimum of the values of its nonzero summands. The collection of smallest polytopes is independent of the order. Now assume Laurent coefficients and a smooth spectrum over an algebraically closed field of characteristic zero. Setting…",
       "tags": [
         "lp-algebras",
         "algebraic-geometry"
