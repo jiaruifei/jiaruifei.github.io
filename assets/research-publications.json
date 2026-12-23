@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-22",
+  "checkedOn": "2026-12-23",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-22",
-      "lastSuccess": "2026-12-22",
+      "checkedOn": "2026-12-23",
+      "lastSuccess": "2026-12-23",
       "matches": 41
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-22",
-      "lastSuccess": "2026-12-22",
+      "checkedOn": "2026-12-23",
+      "lastSuccess": "2026-12-23",
       "matches": 19
     }
   ],
@@ -347,10 +347,10 @@
       ],
       "year": 2026,
       "submitted": "2026-12-11",
-      "updated": "2026-12-12",
-      "url": "https://hexagonmath.org/2612.01222v2",
+      "updated": "2026-12-23",
+      "url": "https://hexagonmath.org/2612.01222v3",
       "repository": "hexagon",
-      "summary": "We construct the \\emph{$\\tau$-amalgamation} of two Jacobi-finite quivers with potential along selected frozen vertices. When the common boundary Cartan matrix has only Dynkin or affine components, the result is Jacobi-finite with prescribed boundary representations. We use polynomial corrections on the affine components. Two orthogonal projections identify presentation weights whose general cokernels vanish at the frozen vertices with pairs of such weights for the factors and send general presentations of those weights to general pairs. For dimension vectors on two specified faces of a submodule Newton polytope, we identify the quiver…",
+      "summary": "We construct the \\emph{$\\tau$-amalgamation} of two Jacobi-finite quivers with potential along selected frozen vertices. We assume rigid boundary presentations, matching Cartan submatrices and $\\tau$-exact partners on the right. The inverse Auslander--Reiten translates of the right boundary representations determine the attachment. In Dynkin type the initial potential is Jacobi-finite. In affine type a polynomial correction of arbitrarily high order ensures Jacobi-finiteness and preserves the boundary extensions. Two orthogonal projections induce a shear on presentation weights and, under reachability hypotheses, realize the crystal tensor…",
       "tags": [
         "representations"
       ],
@@ -365,10 +365,10 @@
       ],
       "year": 2026,
       "submitted": "2026-12-11",
-      "updated": "2026-12-12",
-      "url": "https://hexagonmath.org/2612.01224v2",
+      "updated": "2026-12-23",
+      "url": "https://hexagonmath.org/2612.01224v5",
       "repository": "hexagon",
-      "summary": "We construct a cluster seed whose boundary operators realize the tensor product rule for crystals. We start with two skew-symmetrizable seeds that admit reddening sequences and have exact sink--source pairs at every frozen vertex. For each selected color we make the left frozen vertex mutable and retain the right one. When the Cartan and symmetrizing data agree on these colors, an integral shear identifies the points satisfying the glued source inequalities with pairs of regular tropical points of the factors. If the selected Cartan matrix has finite type, the glued seed admits a reddening sequence. Its regular theta functions give a…",
+      "summary": "We realize the crystal tensor product rule by gluing two skew-symmetrizable ice seeds along selected frozen vertices. We assume that both seeds admit reddening sequences, that each frozen vertex can be made a source, and that the selected colors have exact sink--source pairs with matching Cartan and symmetrizing data. The glued seed admits a reddening sequence. An integral shear identifies its regular theta crystal with the tensor product in the selected colors. Both constructions are associative. We characterize the pure tensors in the glued upper cluster algebra by frozen orders on the left and lower string lengths on the right. In finite…",
       "tags": [
         "representations",
         "clusters"

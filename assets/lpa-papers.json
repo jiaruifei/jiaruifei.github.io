@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "topic": "Laurent Phenomenon Algebras",
-  "checkedAt": "2026-12-22T14:05:24.300Z",
+  "checkedAt": "2026-12-23T13:51:50.579Z",
   "range": {
-    "from": "2026-11-22",
-    "through": "2026-12-22",
+    "from": "2026-11-23",
+    "through": "2026-12-23",
     "basis": "published-or-updated",
     "window": "calendar-month"
   },
@@ -14,23 +14,66 @@
       "id": "arxiv",
       "name": "arXiv",
       "searchUrl": "https://arxiv.org/search/?query=%22Laurent+phenomenon+algebra%22+OR+%22LP+algebra%22&searchtype=all&abstracts=show&order=-announced_date_first&size=50",
-      "status": "error",
-      "checkedAt": "2026-12-22T14:05:24.300Z",
-      "lastSuccessAt": "2026-12-21T15:27:44.593Z",
-      "matchedCount": 6,
-      "error": "export.arxiv.org: HTTP 429"
+      "status": "complete",
+      "checkedAt": "2026-12-23T13:51:50.579Z",
+      "lastSuccessAt": "2026-12-23T13:51:50.579Z",
+      "matchedCount": 7
     },
     {
       "id": "hexagon",
       "name": "Hexagon",
       "searchUrl": "https://hexagonmath.org/search?q=Laurent&per_page=100",
       "status": "complete",
-      "checkedAt": "2026-12-22T14:05:24.300Z",
-      "lastSuccessAt": "2026-12-22T14:05:24.300Z",
+      "checkedAt": "2026-12-23T13:51:50.579Z",
+      "lastSuccessAt": "2026-12-23T13:51:50.579Z",
       "matchedCount": 2
     }
   ],
   "papers": [
+    {
+      "id": "arxiv:2612.37171",
+      "title": "Exchange polytopes of rank three Laurent phenomenon algebras",
+      "authors": [
+        "Oliver Daisey"
+      ],
+      "abstract": "We classify the exchange polytopes of finite type Laurent phenomenon algebras of rank three over unique factorisation domains of characteristic zero. We prove that every such algebra admits an exchange polytope by showing that its cluster complex is a triangulated two-sphere. We then show that there are exactly $254$ combinatorial types, of which $251$ are realised over $\\mathbb{Q}$. The sharp upper bound on the number of clusters is $90$.",
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "activityDate": "2026-12-22",
+      "sources": [
+        {
+          "source": "arxiv",
+          "id": "2612.37171",
+          "versionId": "2612.37171v1",
+          "url": "https://arxiv.org/abs/2612.37171v1",
+          "published": "2026-12-22",
+          "updated": "2026-12-22"
+        }
+      ],
+      "labels": []
+    },
+    {
+      "id": "arxiv:2611.32571",
+      "title": "Theta Functions and Intrinsic Mirrors of Laurent Phenomenon Algebras",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "abstract": "Fix a seed of an upper Laurent phenomenon algebra over a field and a translation-invariant total order on its exponent lattice. We prove that the Newton polytopes of elements with a common least term $x^a$ have a smallest member $Q_a$. Choosing one element with least term $x^a$ and polytope $Q_a$ for each such $a$ gives a basis. In every reachable seed, the Gauss valuation of a nonzero sum in this basis is the minimum of the values of its nonzero summands. The collection of smallest polytopes is independent of the order. Now assume Laurent coefficients and a smooth spectrum over an algebraically closed field of characteristic zero. Setting all curve parameters to one, we compute theta products and a finite presentation of the intrinsic mirror algebra from the exchanges. A seed has a \\emph{polynomial corner} if each exchange can be scaled by a coefficient unit to a polynomial with constant term one. At such a corner, order the exponents by a weight with strictly positive, rationally independent coordinates. For every exponent $a$ and integral weight $p$, the least $a$-weight of the theta function indexed by $p$ in the dual chart equals $\\min_{b\\in Q_a}\\langle b,p\\rangle$. This reciprocity holds for cyclic exchanges and arbitrary pole orders. For fixed supports at a polynomial corner we determine the finitely many normalized coefficient tuples for which the forward mirror is smooth and the augmented second mirror recovers the original algebra in the marked coordinates. These tuples have positive integer entries and lie in distinct orbits under diagonal translation. For a family of smooth threefolds of mutable rank two, we prove the fiber assertion of the double-mirror conjecture of Keel, White and Yu. Every member occurs in the second mirror family, although augmentation yields only one isomorphism class.",
+      "published": "2026-11-24",
+      "updated": "2026-12-20",
+      "activityDate": "2026-12-20",
+      "sources": [
+        {
+          "source": "arxiv",
+          "id": "2611.32571",
+          "versionId": "2611.32571v3",
+          "url": "https://arxiv.org/abs/2611.32571v3",
+          "published": "2026-11-24",
+          "updated": "2026-12-20"
+        }
+      ],
+      "labels": []
+    },
     {
       "id": "arxiv:2612.29994",
       "title": "Bhargava Cubes and Laurent Phenomenon Algebras",
@@ -49,8 +92,7 @@
           "versionId": "2612.29994v1",
           "url": "https://arxiv.org/abs/2612.29994v1",
           "published": "2026-12-18",
-          "updated": "2026-12-18",
-          "stale": true
+          "updated": "2026-12-18"
         }
       ],
       "labels": []
@@ -76,8 +118,7 @@
           "versionId": "2612.23147v1",
           "url": "https://arxiv.org/abs/2612.23147v1",
           "published": "2026-12-14",
-          "updated": "2026-12-14",
-          "stale": true
+          "updated": "2026-12-14"
         }
       ],
       "labels": []
@@ -100,8 +141,7 @@
           "versionId": "2612.12820v1",
           "url": "https://arxiv.org/abs/2612.12820v1",
           "published": "2026-12-08",
-          "updated": "2026-12-08",
-          "stale": true
+          "updated": "2026-12-08"
         }
       ],
       "labels": []
@@ -152,31 +192,7 @@
           "versionId": "2612.05264v1",
           "url": "https://arxiv.org/abs/2612.05264v1",
           "published": "2026-12-03",
-          "updated": "2026-12-03",
-          "stale": true
-        }
-      ],
-      "labels": []
-    },
-    {
-      "id": "arxiv:2611.32571",
-      "title": "Theta Functions and Intrinsic Mirrors of Laurent Phenomenon Algebras",
-      "authors": [
-        "Jiarui Fei"
-      ],
-      "abstract": "We construct bases of upper Laurent phenomenon algebras over a field by minimizing Newton polytopes in a single seed. For any translation-invariant total order on the exponents, each least exponent $a$ that occurs determines a smallest Newton polytope $Q_a$. Choose one element with Newton polytope $Q_a$ and least term $x^a$ for each such $a$. These elements form a basis. In every reachable seed chart, every Gauss valuation takes a nonzero basis expansion to the minimum of its values on the nonzero summands. Suppose the algebra has Laurent coefficients and smooth spectrum over an algebraically closed field of characteristic zero. After setting the curve parameters to one, we compute theta products on the intrinsic mirror from the exchange polynomials and give a finite presentation of the mirror algebra. A seed has a polynomial corner if each exchange polynomial can be multiplied by a unit of the coefficient ring to give a polynomial with constant term one. At such a corner, order the exponents by a weight with strictly positive, rationally independent coordinates. For every lattice exponent $a$ and integral weight $p$, the theta function indexed by $p$ has least $a$-weight $\\min_{b\\in Q_a}\\langle b,p\\rangle$ in the corresponding mirror chart. This reciprocity holds for cyclic exchanges and arbitrary pole orders. For fixed exchange supports and constant terms one, we determine when the mirror is smooth and the second mirror recovers the original algebra in the chosen torus coordinates. The coefficient tuples for which both conditions hold form a computable finite set. All their entries are positive integers.",
-      "published": "2026-11-24",
-      "updated": "2026-11-29",
-      "activityDate": "2026-11-29",
-      "sources": [
-        {
-          "source": "arxiv",
-          "id": "2611.32571",
-          "versionId": "2611.32571v2",
-          "url": "https://arxiv.org/abs/2611.32571v2",
-          "published": "2026-11-24",
-          "updated": "2026-11-29",
-          "stale": true
+          "updated": "2026-12-03"
         }
       ],
       "labels": []
@@ -228,8 +244,7 @@
           "versionId": "2611.31443v1",
           "url": "https://arxiv.org/abs/2611.31443v1",
           "published": "2026-11-23",
-          "updated": "2026-11-23",
-          "stale": true
+          "updated": "2026-11-23"
         }
       ],
       "labels": []
