@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "topic": "Laurent Phenomenon Algebras",
-  "checkedAt": "2026-12-23T13:51:50.579Z",
+  "checkedAt": "2026-12-24T13:56:33.850Z",
   "range": {
-    "from": "2026-11-23",
-    "through": "2026-12-23",
+    "from": "2026-11-24",
+    "through": "2026-12-24",
     "basis": "published-or-updated",
     "window": "calendar-month"
   },
@@ -15,17 +15,17 @@
       "name": "arXiv",
       "searchUrl": "https://arxiv.org/search/?query=%22Laurent+phenomenon+algebra%22+OR+%22LP+algebra%22&searchtype=all&abstracts=show&order=-announced_date_first&size=50",
       "status": "complete",
-      "checkedAt": "2026-12-23T13:51:50.579Z",
-      "lastSuccessAt": "2026-12-23T13:51:50.579Z",
-      "matchedCount": 7
+      "checkedAt": "2026-12-24T13:56:33.850Z",
+      "lastSuccessAt": "2026-12-24T13:56:33.850Z",
+      "matchedCount": 6
     },
     {
       "id": "hexagon",
       "name": "Hexagon",
       "searchUrl": "https://hexagonmath.org/search?q=Laurent&per_page=100",
       "status": "complete",
-      "checkedAt": "2026-12-23T13:51:50.579Z",
-      "lastSuccessAt": "2026-12-23T13:51:50.579Z",
+      "checkedAt": "2026-12-24T13:56:33.850Z",
+      "lastSuccessAt": "2026-12-24T13:56:33.850Z",
       "matchedCount": 2
     }
   ],
@@ -225,29 +225,6 @@
         "A mix of human-written and AI-generated text",
         "Human understanding: some parts"
       ]
-    },
-    {
-      "id": "arxiv:2611.31443",
-      "title": "Cycle popping and positivity in linear Laurent phenomenon algebras",
-      "authors": [
-        "Ross Glew",
-        "Pavlo Pylyavskyy"
-      ],
-      "abstract": "We prove that every monomial in the cluster variables of a linear Laurent phenomenon algebra is a nonnegative combination of cluster monomials, as conjectured by Lam and the second author. The proof uses Wilson's cycle popping. We also give a new proof of Laurent positivity in linear Laurent phenomenon algebras, previously established by the first author.",
-      "published": "2026-11-23",
-      "updated": "2026-11-23",
-      "activityDate": "2026-11-23",
-      "sources": [
-        {
-          "source": "arxiv",
-          "id": "2611.31443",
-          "versionId": "2611.31443v1",
-          "url": "https://arxiv.org/abs/2611.31443v1",
-          "published": "2026-11-23",
-          "updated": "2026-11-23"
-        }
-      ],
-      "labels": []
     }
   ]
 }

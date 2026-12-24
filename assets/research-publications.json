@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-23",
+  "checkedOn": "2026-12-24",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-23",
-      "lastSuccess": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastSuccess": "2026-12-24",
       "matches": 41
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-23",
-      "lastSuccess": "2026-12-23",
+      "checkedOn": "2026-12-24",
+      "lastSuccess": "2026-12-24",
       "matches": 19
     }
   ],
@@ -284,19 +284,17 @@
     },
     {
       "id": "hexagon-2612.01375",
-      "title": "Cluster $R$-Matrices, Theta Bases, and Affine Coenergy",
+      "title": "Cluster $R$-Matrices and Affine Coenergy",
       "authors": [
         "Jiarui Fei"
       ],
       "year": 2026,
       "submitted": "2026-12-12",
-      "updated": "2026-12-12",
-      "url": "https://hexagonmath.org/2612.01375v1",
+      "updated": "2026-12-23",
+      "url": "https://hexagonmath.org/2612.01375v2",
       "repository": "hexagon",
-      "summary": "For a full $\\tau$-amalgamation with a reddening sequence, we construct a cluster $R$-matrix reversing the order of the factors. In finite boundary type we compute its action on the coupled theta basis. For a simply connected semisimple group $G$, we invert the $R$-matrix for the opposite order and restore the colors. This gives $(g,h)\\mapsto(gh^{-1}g,g)$ on $G\\times G$. We determine the fixed algebra of every nonzero power. In affine type we compute local coenergy from a single principal $F$-polynomial and a weight correction. We characterize the coenergies obtained by tropicalizing a monomial times a polynomial and recover the monomial and…",
-      "tags": [
-        "representations"
-      ],
+      "summary": "We construct a cluster $R$-matrix for seeds with reddening sequences and compatible exact boundary pairs. For a finite-type boundary it exchanges the coupled theta bases. For nondegenerate Jacobi-finite realizations we relate the inverse exchange to the switch on presentation weights. For a connected affine boundary we characterize the exchange by requiring it to send $x\\otimes1$ to $1\\otimes x$ and $1\\otimes y$ to $y\\otimes1$. The resulting isomorphisms satisfy the symmetric group relations on seeds and on affinizations. A single dual principal $F$-polynomial gives the local coenergy on all connected components. The affine degree gained by…",
+      "tags": [],
       "journal": null,
       "journalUrl": null
     },
@@ -481,10 +479,10 @@
       ],
       "year": 2026,
       "submitted": "2026-11-21",
-      "updated": "2026-11-28",
-      "url": "https://hexagonmath.org/2611.00790v3",
+      "updated": "2026-12-24",
+      "url": "https://hexagonmath.org/2611.00790v4",
       "repository": "hexagon",
-      "summary": "The exchange matrix and its symmetrizer of a skew-symmetrizable seed determine two families of derivations, indexed by the frozen vertices that become sinks or sources relative to the mutable vertices. In characteristic zero they are locally nilpotent on the upper cluster algebra with polynomial frozen variables, and each family satisfies the Serre relations. We characterize the \\emph{exact pairs} whose derivations form an $\\mathfrak{sl}_2$-triple with their commutator. If every chosen sink has an exact source partner, the derivations give an integrable action of a derived Kac--Moody algebra. Each Cartan component has finite or affine type,…",
+      "summary": "For a skew-symmetrizable cluster algebra admitting a reddening sequence, we construct crystal operators on regular theta functions. In a seed where a frozen vertex is a sink, the greatest exponent of its variable counts the steps to the top of a string. We prove that the theta basis is normalized perfect for the boundary derivations and that their divided powers have nonnegative integral coefficients. We characterize the sink and source pairs that generate $\\mathfrak{sl}_2$. Such pairs give integrable actions of finite or affine type and normal crystals. For words mixing sink and source operators, we show that the successive string lengths…",
       "tags": [
         "representations",
         "clusters"
