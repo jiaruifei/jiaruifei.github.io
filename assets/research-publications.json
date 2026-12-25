@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-24",
+  "checkedOn": "2026-12-25",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-24",
-      "lastSuccess": "2026-12-24",
-      "matches": 41
+      "checkedOn": "2026-12-25",
+      "lastSuccess": "2026-12-25",
+      "matches": 42
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-24",
-      "lastSuccess": "2026-12-24",
+      "checkedOn": "2026-12-25",
+      "lastSuccess": "2026-12-25",
       "matches": 19
     }
   ],
@@ -24,6 +24,24 @@
     }
   },
   "additions": [
+    {
+      "id": "2612.40444",
+      "title": "Tensor Product Multiplicity for Affine Lie Algebras via Laurent Phenomenon Algebras",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40444",
+      "repository": "arxiv",
+      "summary": "We present the tensor product algebra of $\\widehat{\\mathfrak{sl}}_k$ as an increasing union of upper Laurent phenomenon algebras indexed by root height. From their seeds we compute a nested family of rational polyhedral cones. For each tensor product multiplicity we give an explicit height at which the lattice points in a bounded slice index a basis of the dual multiplicity space. Our main application is Schur positivity in affine type $A$. Suppose two highest weights vary with fixed sum and the smaller of their pairings with each positive real coroot weakly increases. By embedding each slice into the corresponding slice for the new weights,…",
+      "tags": [
+        "lp-algebras"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
     {
       "id": "hexagon-2612.05932",
       "title": "Polynomial Mahler Growth and Scaling Symmetries",
@@ -143,10 +161,10 @@
       ],
       "year": 2026,
       "submitted": "2026-12-18",
-      "updated": "2026-12-18",
-      "url": "https://hexagonmath.org/2612.03887v2",
+      "updated": "2026-12-25",
+      "url": "https://hexagonmath.org/2612.03887v3",
       "repository": "hexagon",
-      "summary": "We prove the classically restricted $X=M$ conjecture in the seven exceptional affine types, completing its proof in all affine types. For arbitrary tensor products of Kirillov--Reshetikhin crystals the coenergy character equals the graded character of the fusion product. Our proof in exceptional types uses two theta bases and divisibility of leading exponents. In every affine type we filter cyclic quantum tensor products by counting occurrences of the affine raising generator. The associated graded module is independent of the spectral parameters and specializes to the fusion product.",
+      "summary": "We prove the classically restricted $X=M$ conjecture in the seven exceptional affine types, completing the proof in all affine types. The coenergy character of a tensor product of Kirillov--Reshetikhin crystals equals the graded character of the corresponding fusion product. We compare two theta bases and pass from perfect crystals to arbitrary widths by characterizing the image of crystal similarity through divisibility of leading exponents. On cyclic quantum affine tensor products we recover the grading by counting occurrences of the affine raising generator. The cyclic module for the quantum parabolic algebra is free over the polynomial…",
       "tags": [
         "representations",
         "clusters"
@@ -518,10 +536,10 @@
       ],
       "year": 2026,
       "submitted": "2026-11-19",
-      "updated": "2026-11-19",
-      "url": "https://hexagonmath.org/2611.00668v1",
+      "updated": "2026-12-25",
+      "url": "https://hexagonmath.org/2611.00668v2",
       "repository": "hexagon",
-      "summary": "We identify the Cox ring of every Schubert variety in a symmetrizable Kac--Moody partial flag variety with an upper cluster algebra whose frozen variables are not inverted. The construction also applies to Bott--Samelson varieties for arbitrary words and to their normal projective birational contractions that preserve the standard affine chart. A line-bundle recursion determines the boundary coefficients of the exchange relations. In this mutation class, each nonzero positive simple-root operator and each nonzero stabilizing negative simple-root operator acts in a suitable seed as a monomial times a partial derivative in one frozen variable.…",
+      "summary": "We realize the Cox ring of every Schubert variety in a symmetrizable Kac--Moody partial flag variety as an upper cluster algebra with polynomial frozen variables and the full divisor class grading. The construction descends from Bott--Samelson varieties for arbitrary words. For each nonzero simple-root operator on the Schubert variety we find a seed in which it differentiates one frozen variable and multiplies by a monomial, up to a scalar. One theta basis respects all the resulting kernel filtrations. We compute its cone in word coordinates and construct toric degenerations of common kernels and joint Rees algebras. For standard Levi…",
       "tags": [
         "representations",
         "clusters",

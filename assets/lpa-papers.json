@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "topic": "Laurent Phenomenon Algebras",
-  "checkedAt": "2026-12-24T13:56:33.850Z",
+  "checkedAt": "2026-12-25T13:51:21.749Z",
   "range": {
-    "from": "2026-11-24",
-    "through": "2026-12-24",
+    "from": "2026-11-25",
+    "through": "2026-12-25",
     "basis": "published-or-updated",
     "window": "calendar-month"
   },
@@ -15,21 +15,43 @@
       "name": "arXiv",
       "searchUrl": "https://arxiv.org/search/?query=%22Laurent+phenomenon+algebra%22+OR+%22LP+algebra%22&searchtype=all&abstracts=show&order=-announced_date_first&size=50",
       "status": "complete",
-      "checkedAt": "2026-12-24T13:56:33.850Z",
-      "lastSuccessAt": "2026-12-24T13:56:33.850Z",
-      "matchedCount": 6
+      "checkedAt": "2026-12-25T13:51:21.749Z",
+      "lastSuccessAt": "2026-12-25T13:51:21.749Z",
+      "matchedCount": 7
     },
     {
       "id": "hexagon",
       "name": "Hexagon",
       "searchUrl": "https://hexagonmath.org/search?q=Laurent&per_page=100",
       "status": "complete",
-      "checkedAt": "2026-12-24T13:56:33.850Z",
-      "lastSuccessAt": "2026-12-24T13:56:33.850Z",
+      "checkedAt": "2026-12-25T13:51:21.749Z",
+      "lastSuccessAt": "2026-12-25T13:51:21.749Z",
       "matchedCount": 2
     }
   ],
   "papers": [
+    {
+      "id": "arxiv:2612.40444",
+      "title": "Tensor Product Multiplicity for Affine Lie Algebras via Laurent Phenomenon Algebras",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "abstract": "We present the tensor product algebra of $\\widehat{\\mathfrak{sl}}_k$ as an increasing union of upper Laurent phenomenon algebras indexed by root height. From their seeds we compute a nested family of rational polyhedral cones. For each tensor product multiplicity we give an explicit height at which the lattice points in a bounded slice index a basis of the dual multiplicity space. Our main application is Schur positivity in affine type $A$. Suppose two highest weights vary with fixed sum and the smaller of their pairings with each positive real coroot weakly increases. By embedding each slice into the corresponding slice for the new weights, we show that no multiplicity decreases. We also characterize the constituents of tensor products in which both highest weights are multiples of the Weyl vector.",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "activityDate": "2026-12-24",
+      "sources": [
+        {
+          "source": "arxiv",
+          "id": "2612.40444",
+          "versionId": "2612.40444v1",
+          "url": "https://arxiv.org/abs/2612.40444v1",
+          "published": "2026-12-24",
+          "updated": "2026-12-24"
+        }
+      ],
+      "labels": []
+    },
     {
       "id": "arxiv:2612.37171",
       "title": "Exchange polytopes of rank three Laurent phenomenon algebras",
