@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-25",
+  "checkedOn": "2026-12-26",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-25",
-      "lastSuccess": "2026-12-25",
+      "checkedOn": "2026-12-26",
+      "lastSuccess": "2026-12-26",
       "matches": 42
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-25",
-      "lastSuccess": "2026-12-25",
-      "matches": 19
+      "checkedOn": "2026-12-26",
+      "lastSuccess": "2026-12-26",
+      "matches": 21
     }
   ],
   "revisions": {
@@ -24,6 +24,44 @@
     }
   },
   "additions": [
+    {
+      "id": "hexagon-2612.08084",
+      "title": "Affine Cluster Tensor Products and Their Fusion Degenerations",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-26",
+      "updated": "2026-12-26",
+      "url": "https://hexagonmath.org/2612.08084v1",
+      "repository": "hexagon",
+      "summary": "We determine the spectral parameters selected by full amalgamation of Kirillov--Reshetikhin seeds in every affine type. Each quantum loop module keeps its original spectral center. The tensor product isomorphism preserves the crystal lattice and restricts to an inclusion of Laurent forms. In the classical limit the dual of the glued module is a tensor product of fusion products, one at each support point. We compute the vanishing orders of the specialized denominator of the exchange determinant from coenergy. At each cut we classify the common prime divisors of the joining variables and give a minimal set of generators for the ring of…",
+      "tags": [
+        "representations"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
+    {
+      "id": "hexagon-2612.07794",
+      "title": "Quantum Positivity of Global Cluster Bases",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-25",
+      "updated": "2026-12-25",
+      "url": "https://hexagonmath.org/2612.07794v2",
+      "repository": "hexagon",
+      "summary": "We prove quantum positivity of the structure constants of the global cluster basis for every skew-symmetric seed admitting a reddening sequence. For a Jacobi-finite algebraic potential we construct a bar-invariant basis of a subalgebra of the quantum upper cluster algebra. This is the global cluster basis whenever a reddening sequence is admissible for the potential. A single basis element of nonpositive mutable degree determines the basis if the full subquiver on the zero coordinates has a reddening sequence admissible for the restricted potential. We compute the graded Laurent coefficients by cup product with an Euler class. On acyclic…",
+      "tags": [
+        "representations",
+        "clusters",
+        "algebraic-geometry"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
     {
       "id": "2612.40444",
       "title": "Tensor Product Multiplicity for Affine Lie Algebras via Laurent Phenomenon Algebras",
@@ -510,16 +548,16 @@
     },
     {
       "id": "hexagon-2611.00816",
-      "title": "Kirillov--Reshetikhin crystals from cluster structures on KR Cartan algebras",
+      "title": "Kirillov--Reshetikhin Crystals from Cluster Structures on KR Cartan Algebras",
       "authors": [
         "Jiarui Fei"
       ],
       "year": 2026,
       "submitted": "2026-11-21",
-      "updated": "2026-12-18",
-      "url": "https://hexagonmath.org/2611.00816v3",
+      "updated": "2026-12-26",
+      "url": "https://hexagonmath.org/2611.00816v4",
       "repository": "hexagon",
-      "summary": "For each affine type and finite node $r$, we construct a rational polytope $\\mathscr P_r$ whose dilates realize the full Kirillov--Reshetikhin (KR) crystals. For every width $s\\ge1$ the vertices of $B^{r,s}$ are the lattice points of $s\\mathscr P_r$. We identify the Cartan algebra of the restricted KR current modules with the Cox ring of an affine Schubert variety. Our \\emph{crystal cluster theory} gives the finite arrows on the labels of regular theta functions. In untwisted type we translate the loop parameter and find a cluster chart for each affine Chevalley generator. In that chart the generator acts as a monomial times a partial…",
+      "summary": "We construct a polyhedral model for every Kirillov--Reshetikhin (KR) crystal $B^{r,s}$. For each finite node $r$ of an affine diagram, the lattice points in the dilates of one rational polytope carry the crystals of all widths $s$. We identify the Cartan algebra of the restricted KR modules with a Schubert Cox ring and construct the finite crystal on its regular theta basis. We obtain the affine arrows by loop translation in untwisted type, seed transposition in four twisted families, and folding in $A_{2n}^{(2)}$. In the translated and transposed cases the quantum upper cluster algebras realize the KR modules up to loop rotation. Their…",
       "tags": [
         "representations",
         "clusters",

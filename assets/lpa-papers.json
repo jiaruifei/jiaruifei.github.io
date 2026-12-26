@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "topic": "Laurent Phenomenon Algebras",
-  "checkedAt": "2026-12-25T13:51:21.749Z",
+  "checkedAt": "2026-12-26T13:08:09.489Z",
   "range": {
-    "from": "2026-11-25",
-    "through": "2026-12-25",
+    "from": "2026-11-26",
+    "through": "2026-12-26",
     "basis": "published-or-updated",
     "window": "calendar-month"
   },
@@ -15,8 +15,8 @@
       "name": "arXiv",
       "searchUrl": "https://arxiv.org/search/?query=%22Laurent+phenomenon+algebra%22+OR+%22LP+algebra%22&searchtype=all&abstracts=show&order=-announced_date_first&size=50",
       "status": "complete",
-      "checkedAt": "2026-12-25T13:51:21.749Z",
-      "lastSuccessAt": "2026-12-25T13:51:21.749Z",
+      "checkedAt": "2026-12-26T13:08:09.489Z",
+      "lastSuccessAt": "2026-12-26T13:08:09.489Z",
       "matchedCount": 7
     },
     {
@@ -24,9 +24,9 @@
       "name": "Hexagon",
       "searchUrl": "https://hexagonmath.org/search?q=Laurent&per_page=100",
       "status": "complete",
-      "checkedAt": "2026-12-25T13:51:21.749Z",
-      "lastSuccessAt": "2026-12-25T13:51:21.749Z",
-      "matchedCount": 2
+      "checkedAt": "2026-12-26T13:08:09.489Z",
+      "lastSuccessAt": "2026-12-26T13:08:09.489Z",
+      "matchedCount": 1
     }
   ],
   "papers": [
@@ -218,35 +218,6 @@
         }
       ],
       "labels": []
-    },
-    {
-      "id": "hexagon:2611.00328",
-      "title": "Laurent Phenomenon Algebras on Minuscule Grassmannians and their Mirrors",
-      "authors": [
-        "Jiarui Fei"
-      ],
-      "abstract": "We construct Laurent phenomenon (LP) seeds whose upper algebras are the homogeneous coordinate rings of the half-spin Grassmannians and the Freudenthal variety. The frozen coordinate lines form a Coxeter orbit and define an anticanonical divisor. For these varieties and for the Cayley plane with the seed of Daisey and Ducat, we identify the Keel--Yu mirror of the affine boundary complement with an explicit upper LP algebra after specializing the curve-class parameters to one. We determine the theta function of each boundary component and hence the superpotential. The half-spin formulas are uniform in the rank. In the exceptional cases we compute the theta functions from contact orders and Laurent divisibility. The mirror identifications hold over the integers, and the intrinsic theta basis is valuatively independent in every reachable seed.",
-      "published": "2026-11-12",
-      "updated": "2026-11-25",
-      "activityDate": "2026-11-25",
-      "sources": [
-        {
-          "source": "hexagon",
-          "id": "2611.00328",
-          "versionId": "2611.00328v2",
-          "url": "https://hexagonmath.org/2611.00328v2",
-          "published": "2026-11-12",
-          "updated": "2026-11-25",
-          "labels": [
-            "A mix of human-written and AI-generated text",
-            "Human understanding: some parts"
-          ]
-        }
-      ],
-      "labels": [
-        "A mix of human-written and AI-generated text",
-        "Human understanding: some parts"
-      ]
     }
   ]
 }
