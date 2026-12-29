@@ -1,23 +1,29 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-28",
+  "checkedOn": "2026-12-29",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-28",
-      "lastSuccess": "2026-12-28",
+      "checkedOn": "2026-12-29",
+      "lastSuccess": "2026-12-29",
       "matches": 42
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-28",
-      "lastSuccess": "2026-12-28",
+      "checkedOn": "2026-12-29",
+      "lastSuccess": "2026-12-29",
       "matches": 21
     }
   ],
   "revisions": {
+    "2610.09868": {
+      "updated": "2026-12-27"
+    },
+    "2611.07549": {
+      "updated": "2026-12-28"
+    },
     "hexagon-2611.00328": {
       "updated": "2026-11-25",
       "url": "https://hexagonmath.org/2611.00328v2"
@@ -120,15 +126,15 @@
       "id": "2612.32700",
       "title": "Positive Cluster Formulas for the Brylinski--Kostant Filtration",
       "authors": [
-        "JiaRui Fei",
+        "Jiarui Fei",
         "Minruo Zhang"
       ],
       "year": 2026,
       "submitted": "2026-12-20",
-      "updated": "2026-12-20",
+      "updated": "2026-12-26",
       "url": "https://arxiv.org/abs/2612.32700",
       "repository": "arxiv",
-      "summary": "The Brylinski--Kostant filtration gives a graded multiplicity at each weight. We ask when a given crystal string first occurs as the leading string of a vector in this filtration. In every finite type we recover this first degree from the flag seed by a positive expression involving the principal $F$-polynomial of a single cluster monomial. On an extension of the seed the degree is the order of a quotient of two compatible principal $F$-polynomials. For a fixed reduced word the construction has polynomial size in the height bound $H$, uniformly in the highest weight. After fixed monomial substitutions, recovering the graded multiplicity from…",
+      "summary": "We refine the graded weight multiplicities of the Brylinski--Kostant filtration by crystal strings. The {first degree} of a string is the least filtration degree of a weight vector with that leading exponent. When the weight is dominant, summing the corresponding powers of $q$ gives Lusztig's $q$-analogue of weight multiplicity. For any reduced word for the longest element of a finite Weyl group, we compute each first degree by a positive expression in initial monomials and the $F$-polynomial of one cluster monomial on the flag seed. On an extended seed, we construct a single $F$-polynomial that records all strings and their first degrees…",
       "tags": [
         "representations",
         "clusters"
@@ -358,18 +364,17 @@
       "id": "2612.19791",
       "title": "Quantum Cluster $R$-Matrices and Affine Coenergy",
       "authors": [
-        "JiaRui Fei",
+        "Jiarui Fei",
         "Tian Liu"
       ],
       "year": 2026,
       "submitted": "2026-12-12",
-      "updated": "2026-12-12",
+      "updated": "2026-12-25",
       "url": "https://arxiv.org/abs/2612.19791",
       "repository": "arxiv",
-      "summary": "A direct cluster isomorphism between the two orders of a $τ$-amalgamation lifts to a quantum module isomorphism preserving the upper global bases, provided it respects the selected boundary data of finite Cartan type. For a simply connected semisimple group $G$, the resulting quantum cluster $R$-matrix on $\\mathcal O_q(G)^{\\otimes 2}$ quantizes the substitution $(g,h)\\mapsto(h,hg^{-1}h)$. We characterize it by relative matrix coefficients and determine the fixed algebra of every nonzero power. In affine type we recover local coenergy from the reduction of the normalized $R$-matrix on a connected tensor crystal. We bound the total pole order…",
+      "summary": "We lift cluster $R$-matrices to isomorphisms of quantum modules with upper global bases. In finite boundary type the lifts satisfy the braid relation with the induced permutation of colors. For a simply connected semisimple group $G$ we characterize the lift on $\\mathcal O_q(G)^{\\otimes 2}$ by relative matrix coefficients and determine the fixed algebra of each nonzero power. In affine type we recover local coenergy by reducing the normalized $R$-matrix on the crystal lattice. For full affine gluings we construct the rational $R$-matrix on finite-dimensional homogeneous components by keeping one auxiliary coefficient. It reverses every…",
       "tags": [
-        "representations",
-        "algebraic-geometry"
+        "representations"
       ],
       "journal": null,
       "journalUrl": null
@@ -378,15 +383,15 @@
       "id": "2612.19559",
       "title": "Quantum Cluster Realization of Tensor Products and Their Upper Global Bases",
       "authors": [
-        "JiaRui Fei",
+        "Jiarui Fei",
         "Tian Liu"
       ],
       "year": 2026,
       "submitted": "2026-12-12",
-      "updated": "2026-12-12",
+      "updated": "2026-12-25",
       "url": "https://arxiv.org/abs/2612.19559",
       "repository": "arxiv",
-      "summary": "We realize tensor products of quantum group modules by $τ$-amalgamating two skew-symmetrizable seeds along frozen vertices of finite boundary Cartan type. Under the boundary and reddening hypotheses on the factors, the resulting isomorphism identifies the upper crystal lattices and matches the upper global bases according to the crystal tensor product rule. In the basis of pure tensors, each image has leading coefficient one. The remaining terms have strictly lower weight in the right factor and coefficients in $v^{-1}\\mathbb Z[v^{-1}]$, where $v$ is the quantum parameter. The inverse has the same triangularity. At $v=1$ we recover the…",
+      "summary": "For two skew-symmetrizable seeds with reddening and matching boundary data of finite Cartan type, we show that the global cluster basis of their $τ$-amalgamation induces the upper global basis of the tensor product. The factorization is independent of parenthesization. Each basis element has the pure tensor prescribed by the crystal rule as its leading term. All corrections have strictly lower right weight and coefficients in $v^{-1}\\mathbb Z[v^{-1}]$. At $v=1$ we recover the factorization of regular middle algebras. We characterize the rational and integral extensions of compatible forms and give explicit twists realizing multiplication as…",
       "tags": [
         "representations"
       ],
@@ -497,10 +502,10 @@
       ],
       "year": 2026,
       "submitted": "2026-11-28",
-      "updated": "2026-12-13",
+      "updated": "2026-12-25",
       "url": "https://arxiv.org/abs/2611.38705",
       "repository": "arxiv",
-      "summary": "For a skew-symmetrizable quantum seed admitting a reddening sequence, we construct a lattice common to all seeds. With all frozen variables inverted, the integral bar-invariant lifts of its distinguished residues form the common triangular basis. When some remain polynomial, the regular lifts span the upper cluster algebra over $\\mathbb Z[v^{\\pm1}]$ precisely when each lift and the corresponding classical theta function have the same orders along those frozen divisors. We quantize the boundary derivations at reachable sinks and sources and prove a quantum analogue of biperfectness. Choose one or more sinks and let $F$ be the based product of…",
+      "summary": "For a skew-symmetrizable quantum seed admitting a reddening sequence, we construct a lattice common to all seeds. With all frozen variables inverted, the integral bar-invariant lifts of its residue basis form the \\emph{global cluster basis}, which agrees with the common triangular basis. When some frozen variables remain polynomial, we prove that the regular lifts span the quantum upper cluster algebra if and only if, along each of these frozen divisors, every lift has the same order as the classical theta function of the same index. We quantize the boundary derivations at reachable sinks and sources and prove quantum biperfectness. For a…",
       "tags": [
         "representations",
         "clusters"
