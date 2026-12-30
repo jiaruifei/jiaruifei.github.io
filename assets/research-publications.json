@@ -1,25 +1,28 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-29",
+  "checkedOn": "2026-12-30",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-29",
-      "lastSuccess": "2026-12-29",
+      "checkedOn": "2026-12-30",
+      "lastSuccess": "2026-12-30",
       "matches": 42
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-29",
-      "lastSuccess": "2026-12-29",
-      "matches": 21
+      "checkedOn": "2026-12-30",
+      "lastSuccess": "2026-12-30",
+      "matches": 22
     }
   ],
   "revisions": {
     "2610.09868": {
       "updated": "2026-12-27"
+    },
+    "2610.29051": {
+      "updated": "2026-12-29"
     },
     "2611.07549": {
       "updated": "2026-12-28"
@@ -30,6 +33,24 @@
     }
   },
   "additions": [
+    {
+      "id": "hexagon-2612.12300",
+      "title": "Current representations of quivers and geometric fusion",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://hexagonmath.org/2612.12300v1",
+      "repository": "hexagon",
+      "summary": "We construct a monoidal category of graded representations for each finite quiver without loops or oriented two-cycles. The raising and lowering operators act through the spherical cohomological Hall algebra and its opposite. Current relations couple the two actions. Specializing the images of pushforwards from varieties of ordered flags in framed quiver representations gives a biexact product, which we call fusion. If one of two simple objects has simple square, their product in either order has simple head and simple socle. We determine all homogeneous morphisms between the two products. The proof compares the filtrations associated with…",
+      "tags": [
+        "representations"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
     {
       "id": "hexagon-2612.08084",
       "title": "Affine Cluster Tensor Products and Their Fusion Degenerations",
