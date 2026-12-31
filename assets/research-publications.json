@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-30",
+  "checkedOn": "2026-12-31",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-30",
-      "lastSuccess": "2026-12-30",
+      "checkedOn": "2026-12-31",
+      "lastSuccess": "2026-12-31",
       "matches": 42
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-30",
-      "lastSuccess": "2026-12-30",
-      "matches": 22
+      "checkedOn": "2026-12-31",
+      "lastSuccess": "2026-12-31",
+      "matches": 23
     }
   ],
   "revisions": {
@@ -47,6 +47,25 @@
       "summary": "We construct a monoidal category of graded representations for each finite quiver without loops or oriented two-cycles. The raising and lowering operators act through the spherical cohomological Hall algebra and its opposite. Current relations couple the two actions. Specializing the images of pushforwards from varieties of ordered flags in framed quiver representations gives a biexact product, which we call fusion. If one of two simple objects has simple square, their product in either order has simple head and simple socle. We determine all homogeneous morphisms between the two products. The proof compares the filtrations associated with…",
       "tags": [
         "representations"
+      ],
+      "journal": null,
+      "journalUrl": null
+    },
+    {
+      "id": "hexagon-2612.12338",
+      "title": "Monoidal Categorification and Mutation Equivalences for Quantum Cluster Algebras",
+      "authors": [
+        "Jiarui Fei"
+      ],
+      "year": 2026,
+      "submitted": "2026-12-30",
+      "updated": "2026-12-30",
+      "url": "https://hexagonmath.org/2612.12338v1",
+      "repository": "hexagon",
+      "summary": "For a quantum cluster algebra with skew-symmetric principal part, we construct quantum monoidal seeds in a category of current representations. We assume that the extended exchange matrix $E$ and the integral skew form $\\Omega$ satisfy $\\Omega E=(I\\;0)^{\\mathsf t}$. Each cluster monomial is the character of a real simple object. For a mutable cluster variable this object is also prime. Two nonsplit exact sequences realize each exchange, and their classes span the respective one-dimensional extension spaces. The construction assigns to each seed a category in which one-dimensional objects represent its variables. We lift mutation to an exact…",
+      "tags": [
+        "representations",
+        "clusters"
       ],
       "journal": null,
       "journalUrl": null
@@ -257,17 +276,18 @@
     },
     {
       "id": "hexagon-2612.03029",
-      "title": "Zamolodchikov Integrability, Scattering and Laurent Positivity in Affine--Finite $T$-Systems",
+      "title": "Zamolodchikov Integrability, Weyl Groups and Hamiltonian Dynamics of $T$-Systems",
       "authors": [
         "Jiarui Fei"
       ],
       "year": 2026,
       "submitted": "2026-12-16",
-      "updated": "2026-12-16",
-      "url": "https://hexagonmath.org/2612.03029v2",
+      "updated": "2026-12-31",
+      "url": "https://hexagonmath.org/2612.03029v3",
       "repository": "hexagon",
-      "summary": "Cluster algebra, $T$-system, Zamolodchikov integrability",
+      "summary": "We prove Pylyavskyy's conjecture that a bipartite recurrent quiver is Zamolodchikov integrable exactly when it admits a subadditive labeling. For connected quivers it suffices to test one vertex for at most exponential growth starting from all ones. The criterion extends to skew-symmetrizable exchange matrices. In the affine--finite case we construct a rational Galois cover on which alternating mutation is monomial. The Galois group is a finite Weyl group whose longest element governs tropical scattering. Its orbit sums give a theta basis for a polynomial algebra containing all minimal recurrence coefficients. On the positive symplectic…",
       "tags": [
+        "representations",
         "clusters"
       ],
       "journal": null,
