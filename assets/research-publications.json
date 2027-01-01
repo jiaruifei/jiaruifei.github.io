@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-31",
+  "checkedOn": "2027-01-01",
   "sources": [
     {
       "id": "arxiv",
       "status": "complete",
-      "checkedOn": "2026-12-31",
-      "lastSuccess": "2026-12-31",
+      "checkedOn": "2027-01-01",
+      "lastSuccess": "2027-01-01",
       "matches": 42
     },
     {
       "id": "hexagon",
       "status": "complete",
-      "checkedOn": "2026-12-31",
-      "lastSuccess": "2026-12-31",
+      "checkedOn": "2027-01-01",
+      "lastSuccess": "2027-01-01",
       "matches": 23
     }
   ],
@@ -190,10 +190,10 @@
       ],
       "year": 2026,
       "submitted": "2026-12-20",
-      "updated": "2026-12-20",
-      "url": "https://hexagonmath.org/2612.04661v1",
+      "updated": "2027-01-01",
+      "url": "https://hexagonmath.org/2612.04661v2",
       "repository": "hexagon",
-      "summary": "We prove the conjecture of Galashin and Pylyavskyy on quadratic growth of logarithms in affine--affine $T$-systems. For positive initial data, the coordinate logarithms divided by the square of time converge in both time directions to the same positive multiple of the common Perron vector. We determine the minimum of this coefficient and recover the limiting Newton polytopes from its asymptotics along rays in logarithmic coordinates. The proof applies to symmetrizable pairs and uses no classification. A rational function satisfies a linear recurrence precisely when it is homogeneous of degree zero for the Perron labeling and its forward…",
+      "summary": "We prove the conjecture of Galashin and Pylyavskyy on quadratic growth of logarithms in affine--affine $T$-systems. For positive initial data, the coordinate logarithms divided by the square of time converge in both time directions to the same positive multiple of the common Perron vector. We determine the minimum of this coefficient and recover the limiting Newton polytopes from its asymptotics along rays in logarithmic coordinates. The proof applies to symmetrizable pairs and uses no classification. Suppose the forward iterates of a rational function are regular on a common nonempty Zariski open set. They satisfy a linear recurrence…",
       "tags": [
         "clusters"
       ],
